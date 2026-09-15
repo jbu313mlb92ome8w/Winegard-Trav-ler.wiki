@@ -1,0 +1,1 @@
+Know Software versions and their quirks.
