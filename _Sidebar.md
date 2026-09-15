@@ -5,4 +5,5 @@
 - [Commands](Commands)
 
 ### [Hardware](Hardware)
-- [SK-1000](SK-1000)
+- [Standard](Standard)
+- [Pro](Pro)
