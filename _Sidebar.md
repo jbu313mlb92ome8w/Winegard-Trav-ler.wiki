@@ -1,7 +1,7 @@
 ### [Home](Home)
 
 ### [Software](Software)
-- [Known Versions](KnownVersions)
+- [Known Versions](Known Versions)
 - [Commands](Commands)
 
 ### [Hardware](Hardware)
