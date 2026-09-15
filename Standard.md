@@ -9,3 +9,7 @@ Satellite Dish Hardware Package Models:
 - Dish Network
   - SM-0022
 - Shaw Direct
+<br>
+
+Official Help:<br>
+https://help.winegard.com/portal/en/kb/mobile-tv-products/mobile-satellite-antennas/trav-ler
