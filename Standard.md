@@ -1,7 +1,8 @@
 Hardware Versions:
 - SK-1000 (DN)
 - SK-3003 (DTV)
-- SK-3005
+- SK-3005 (DTV)
+- SK-7003 (Shaw)
 <br>
 
 Satellite Dish Hardware Package Models:
