@@ -1,6 +1,7 @@
 ### [Home](Home)
 
 ### [Software](Software)
+- [Known Versions](Known Versions)
 - [Help](Help)
 
 ### [Hardware](Hardware)
