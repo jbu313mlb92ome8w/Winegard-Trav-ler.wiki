@@ -3,3 +3,5 @@
 ### [Software](Software)
 - [Help](Help)
 
+### [Hardware](Hardware)
+- [SK-1000]
