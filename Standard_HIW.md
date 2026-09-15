@@ -14,6 +14,9 @@
 - All of the wire connectors (except the debug) are “Micro-Fit 3.0mm Pitch”.
 <br>
 
+- All hardware is SAE, not metric.
+<br>
+
 - More advanced and probably not needed, there is a TTL header labelled "MOT" on the ODU that gives direct access to the motor control menu (dcmc). I haven’t play with it much. Maybe it will allow for motor control commands to override an existing executing one?
 <br>
 
