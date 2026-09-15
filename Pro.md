@@ -1,5 +1,5 @@
 Hardware Versions:
-- 
+- (Pending)
 <br>
 
 Satellite Dish Hardware Package Models:
@@ -8,7 +8,7 @@ Satellite Dish Hardware Package Models:
 - Dish Network
   - SK2DISH
 - Shaw Direct
-  -
+  - (Pending)
 <br>
 
 Official Help:<br>
