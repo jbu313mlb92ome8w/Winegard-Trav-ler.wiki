@@ -1,2 +1,2 @@
 - [Software](Software)
-  - [Help](Software-Help)
+  - [Help](Help)
