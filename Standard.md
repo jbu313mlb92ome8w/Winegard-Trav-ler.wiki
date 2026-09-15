@@ -9,7 +9,7 @@ Satellite Dish Hardware Package Models:
 - Dish Network
   - SM-0022
 - Shaw Direct
- - (Pending)
+  - (Pending)
 <br>
 
 Official Help:<br>
