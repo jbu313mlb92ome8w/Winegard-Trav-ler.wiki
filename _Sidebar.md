@@ -1,5 +1,5 @@
 - [Home](Home)
 
 ### [Software](Software)
-  - [Help](Help)
+- [Help](Help)
 
