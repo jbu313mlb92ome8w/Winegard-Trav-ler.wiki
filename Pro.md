@@ -4,11 +4,13 @@ Hardware Versions:
 
 Satellite Dish Hardware Package Models:
 - DirectTV
-  - SK2DIRECT
+  - SK2SWM3?
 - Dish Network
   - SK2DISH
 - Shaw Direct
-  - (Pending)
+  - SK2SHAW
+- Bell
+  - SK2BELL
 <br>
 
 Official Help:<br>
