@@ -8,7 +8,7 @@
 <br>
 
 - The IDU can be used to “unbrick” the ODU. After the IDU boots you can hold enter and get a menu. There’s an option to “reflash”. I believe it forces the ODU to use the default values in the NVS menu. Either way it worked for when my ODU refused to fully boot. The factory reset option didn’t fix whatever I had broke.
-  - Presumably setting the minimum elevation to -25. 0 did work though.
+  - Presumably setting the minimum elevation to -25 is what caused the no boot. 0 did work though.
 <br>
 
 - The six wire connector from the IDU to ODU is a “Micro-Fit 3.0mm Pitch” connector.
