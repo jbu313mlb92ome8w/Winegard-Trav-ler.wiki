@@ -2,7 +2,7 @@
 
 ### [Software](Software)
 - [Known Versions](KnownVersions)
-- [Help](Help)
+- [Commands](Commands)
 
 ### [Hardware](Hardware)
 - [SK-1000](SK-1000)
