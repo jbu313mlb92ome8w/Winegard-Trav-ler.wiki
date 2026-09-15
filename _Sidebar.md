@@ -1,3 +1,4 @@
 ### Software
 
-- [Help](Software-Help)
+- {Software](Software)
+  - [Help](Software-Help)
