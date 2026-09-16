@@ -2,16 +2,16 @@
 - SK-1000 (DN 1000)
 - SK-3003 (DTV Triple)
 - SK-3005 (DTV Slimline 3x LNB)
-- SK-7003 (SH)
+- SK-7003 (SD)
 - SK-SWM3 (DTV Slimline 1x LNB)
 <br>
 
 ## Satellite Dish Hardware Package Models:
 - LG-2112
 - SM-0022
-Also, the four digits are the password to the "Select Antenna" menu.
-- So 2112 for the LG antenna selection menu.
-- So 0022 for the SM antenna selection menu.
+- Also, the four digits are the password to the "Select Antenna" menu.
+  - So 2112 for the LG antenna selection menu.
+  - So 0022 for the SM antenna selection menu.
 Under the LG or SM menu you can select your provider and what i Presume is the LNB type.
 <br>
 
