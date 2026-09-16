@@ -1,5 +1,5 @@
 ### IDU
-U100 = TI SN65176B, RS-485 Differential Bus Transceiver
+U100 = TI SN65176B, RS-485 Differential Bus Transceiver<br>
 U101 = TI SN65176B, RS-485 Differential Bus Transceiver
 U102 = TI SN65176B, RS-485 Differential Bus Transceiver
 U103 = TI SN65176B, RS-485 Differential Bus Transceiver (FLIPPED 180 OF THE OTHER U10#)
