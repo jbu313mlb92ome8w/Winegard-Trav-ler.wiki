@@ -1,18 +1,25 @@
-Hardware Versions:
-- SK-1000 (DN)
-- SK-3003 (DTV)
-- SK-3005 (DTV)
-- SK-7003 (Shaw)
+## Hardware Versions:
+- SK-1000 (DN 1000)
+- SK-3003 (DTV Triple)
+- SK-3005 (DTV Slimline)
+- SK-7003 (SH)
 <br>
 
-Satellite Dish Hardware Package Models:
-- DirectTV
-  - LG-2112
-- Dish Network
-  - SM-0022
-- Shaw Direct
-  - (Pending)
+## Satellite Dish Hardware Package Models:
+- LG-2112
+- SM-0022
+Also, the four digits are the password to the "Select Antenna" menu.
+- So 2112 for the LG antenna selection menu.
+- So 0022 for the SM antenna selection menu.
+Under the LG or SM menu you can select your provider and what i Presume is the LNB type.
 <br>
 
 Official Help:<br>
 https://help.winegard.com/portal/en/kb/mobile-tv-products/mobile-satellite-antennas/trav-ler
+
+Sources:<br>
+https://rvsatellite.com/support/winegard/
+https://rvsatellite.com/wp-content/uploads/2021/10/2452238-Travler-SK-1000-Hyrbid-Rev9-7-20_web.pdf
+https://www.rvsatellite.com/Manuals/Winegard/2452126_travler.pdf
+https://www.rvsatellite.com/Manuals/Winegard/2452133_travler_3005.pdf
+
