@@ -20,7 +20,7 @@ U25 = NXP MK64FN1M0VLQ12, Cortex-M4 at 120 MHz, 1 MB flash, 256 kB SRAM, USB, mu
 U32 = NXP LPC2103, ARM7TDMI-S, only 32 kB flash<br>
 <br>
 ## IDU Mappings
-#### I guarantee Nothing
+#### I Guarantee Nothing
 U400 to Destination<br>
 1 TO U400, ARROW TO PIN 1<br>
 2 TO P400.5 TO (BLANK) TO R402 TO D101 TO R105 TO U102<br>
