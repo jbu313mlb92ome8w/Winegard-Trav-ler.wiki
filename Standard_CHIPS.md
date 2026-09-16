@@ -12,7 +12,8 @@ U501 = NS LMC6482AIM, dual CMOS rail-to-rail input/output op amp<br>
 U601 = UNPOPULATED<br>
 P400 = UNPOPULATED HEADER<br>
 Y400 = UNPOPULATED<br>
-
+<br>
+<br>
 # ODU
 U9 = BCM BCM4515K0LEG<br>
 U20 = ALT 10M02SCU169I7G, Configuration-flash-based fabric<br>
