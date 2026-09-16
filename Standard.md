@@ -1,8 +1,9 @@
 ## Hardware Versions:
 - SK-1000 (DN 1000)
 - SK-3003 (DTV Triple)
-- SK-3005 (DTV Slimline)
+- SK-3005 (DTV Slimline 3x LNB)
 - SK-7003 (SH)
+- SK-SWM3 (DTV Slimline 1x LNB)
 <br>
 
 ## Satellite Dish Hardware Package Models:
@@ -19,6 +20,8 @@ https://help.winegard.com/portal/en/kb/mobile-tv-products/mobile-satellite-anten
 <br>
 
 Sources:<br>
+https://www.youtube.com/watch?v=1y_WggaG2cw
+- How I made the connection with the LG ans SM codes.
 https://rvsatellite.com/support/winegard/<br>
 https://www.rvsatellite.com/Manuals/Winegard/SK-1000.pdf<br>
 https://rvsatellite.com/wp-content/uploads/2021/10/2452238-Travler-SK-1000-Hyrbid-Rev9-7-20_web.pdf<br>
