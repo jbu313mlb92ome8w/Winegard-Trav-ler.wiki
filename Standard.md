@@ -16,10 +16,12 @@ Under the LG or SM menu you can select your provider and what i Presume is the L
 
 Official Help:<br>
 https://help.winegard.com/portal/en/kb/mobile-tv-products/mobile-satellite-antennas/trav-ler
+<br>
 
 Sources:<br>
-https://rvsatellite.com/support/winegard/
-https://rvsatellite.com/wp-content/uploads/2021/10/2452238-Travler-SK-1000-Hyrbid-Rev9-7-20_web.pdf
-https://www.rvsatellite.com/Manuals/Winegard/2452126_travler.pdf
-https://www.rvsatellite.com/Manuals/Winegard/2452133_travler_3005.pdf
+https://rvsatellite.com/support/winegard/<br>
+https://www.rvsatellite.com/Manuals/Winegard/SK-1000.pdf<br>
+https://rvsatellite.com/wp-content/uploads/2021/10/2452238-Travler-SK-1000-Hyrbid-Rev9-7-20_web.pdf<br>
+https://www.rvsatellite.com/Manuals/Winegard/2452126_travler.pdf<br>
+https://www.rvsatellite.com/Manuals/Winegard/2452133_travler_3005.pdf<br>
 
