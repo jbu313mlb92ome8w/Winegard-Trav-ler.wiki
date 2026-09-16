@@ -1,5 +1,5 @@
 ## Hardware Versions:
-- SK-1000 (DN 1000)
+- SK-1000 (DN/BTV 1000)
 - SK-3003 (DTV Triple)
 - SK-3005 (DTV Slimline 3x LNB)
 - SK-7003 (SD)
