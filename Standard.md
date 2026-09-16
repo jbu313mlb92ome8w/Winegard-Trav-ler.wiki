@@ -11,7 +11,8 @@
 - SM-0022
 - Also, the four digits are the password to the "Select Antenna" menu.
   - So 2112 for the LG antenna selection menu.
-  - So 0022 for the SM antenna selection menu.<br>
+  - So 0022 for the SM antenna selection menu.
+<br>
 Under the LG or SM menu you can select your provider and what I presume is the LNB type.
 <br>
 
