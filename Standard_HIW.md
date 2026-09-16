@@ -20,7 +20,7 @@
 - A standard 16x2 (1602) LCD can mount to a unmounted (out of the case) IDU. The reason the IDU has to be unmounted is that the OEM IDU LCD needs the header at the bottom left, when looking at the screen side. The run of the mill LCDs have the header at top left. That means a standard LCD will be hanging below the top of the IDU when mounted.
   - The OEM LCD has dual headers, top and bottom left with 16 pins each.
   - Always check your voltage pins before hooking up a screen to prevent damage. All the screens I've found have had the same pin layout, but you never know.
-   - I've only found RGB LCDs with headers that have a bottom left mounting header. They are usually dual headers, top and bottom left, but have 18 pins vs the standard 16.
+  - I've only found RGB LCDs with headers that have a bottom left mounting header. They are usually dual headers, top and bottom left, but have 18 pins vs the standard 16.
 <br>
 
 - More advanced and probably not needed, there is a TTL header labelled "MOT" on the ODU that gives direct access to the motor control menu (dcmc). I haven’t play with it much. Maybe it will allow for motor control commands to override an existing executing one?
