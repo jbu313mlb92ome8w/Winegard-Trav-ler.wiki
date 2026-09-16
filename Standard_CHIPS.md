@@ -1,4 +1,4 @@
-### IDU
+## IDU
 U100 = TI SN65176B, RS-485 Differential Bus Transceiver<br>
 U101 = TI SN65176B, RS-485 Differential Bus Transceiver<br>
 U102 = TI SN65176B, RS-485 Differential Bus Transceiver<br>
@@ -13,7 +13,7 @@ U601 = UNPOPULATED<br>
 P400 = UNPOPULATED HEADER<br>
 Y400 = UNPOPULATED<br>
 <br>
-### ODU
+## ODU
 U9 = BCM BCM4515K0LEG<br>
 U20 = ALT 10M02SCU169I7G, Configuration-flash-based fabric<br>
 U25 = NXP MK64FN1M0VLQ12, Cortex-M4 at 120 MHz, 1 MB flash, 256 kB SRAM, USB, multiple UARTs, Ethernet MAC<br>
