@@ -44,7 +44,7 @@ U400 to Destination<br>
 71 VDD 3.3<br>
 72 VSS<br>
 81 R334 TO D309 TO TZ303 TO J301<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TO TP308 GND_Detect (back of board)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TO TP308 GND_Detect (back of board)<br>
 83 VSS<br>
 84 VDCDC 3.3<br>
 87<br>
