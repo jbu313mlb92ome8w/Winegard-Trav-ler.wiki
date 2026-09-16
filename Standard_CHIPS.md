@@ -26,9 +26,9 @@ U400 to Destination<br>
 2 TO P400.5 TO (BLANK) TO R402 TO D101 TO R105 TO U102<br>
 4 TO P400.3 TO (BLANK) TO R403 TO D101 TO R105 TO U102<br>
 7 TO R312 TO J302<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;R313 TO J301<br>
-     C308 TO VSS<br>
-     D302 TO VDD 3.3<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;R313 TO J301<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C308 TO VSS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;D302 TO VDD 3.3<br>
 10 VDDA 3.3<br>
 11 VSSA<br>
 13 VDCDC 3.3<br>
