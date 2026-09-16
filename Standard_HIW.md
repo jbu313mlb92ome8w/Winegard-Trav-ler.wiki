@@ -9,6 +9,7 @@
 
 - The IDU can be used to “unbrick” the ODU. After the IDU boots you can hold enter and get a menu. There’s an option to “reflash”. I believe it forces the ODU to use the default values in the NVS menu. Either way it worked for when my ODU refused to fully boot. The factory reset option didn’t fix whatever I had broke.
   - Presumably setting the minimum elevation to -25 is what caused the no boot. 0 did work though.
+  - The reflash method will not recover a bootloder mishap: `bl` menu and `ld` command. DO NOT DO IT!
 <br>
 
 - All of the wire connectors (except the debug) are “Micro-Fit 3.0mm Pitch”.
@@ -29,5 +30,7 @@
 - The debug ports use RS422 from my understanding. I know testing has shown RS485 hardware chains work. The silkscreen on the back of the IDU and ODU have the pins labeled as RA, RB, TA, TB. From what I’ve gathered that’s RS422. When using a RS485 to USB adapter it would not work. Maybe the hardware chains using RS485 somehow gets the RS422 to work good enough. Using the RS485 chain could also be leading to missed commands during operation.
 <br>
 
-- The debug and six pin connector both use RS422. The only difference is the positive power. The debug +power wire is connected to the 5v rail. I haven’t tried putting the 5v to the debug port. I think it would just power the 5v rail and down convert to the 3.3v rail with the onboard power system. I haven’t felt the need to be that brave yet though. The six pin connector uses 48v.
+- The debug and six pin connector both use RS422. The only difference is the positive power. The debug +power wire is connected to the 5v rail. The six pin connector uses 48v.
+  - For sure the ODU "chips" can be manually powered by powering the 5v rail directly on the board.
+  - I haven’t tried putting the 5v to the debug port. I don't see why it would be any different than powering the board directly. TBD. 
 <br>
