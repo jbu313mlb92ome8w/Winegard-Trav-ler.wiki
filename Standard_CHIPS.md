@@ -22,11 +22,11 @@ U32 = NXP LPC2103, ARM7TDMI-S, only 32 kB flash<br>
 ## IDU Mappings
 #### I Guarantee Nothing
 #### U400 (ARROW TO PIN 1) to Destination<br>
-1 TO P400.13 TDO/SWO<br>
+1 TO P400.13 TDO<br>
 2 TO P400.5 TDI TO (BLANK) TO R402 TO D101 TO R105 TO U102<br>
-3 TO P400.7 TMS/SWDIO<br>
+3 TO P400.7 TMS<br>
 4 TO P400.3 TRST TO (BLANK) TO R403 TO D101 TO R105 TO U102<br>
-5 TO P400.9 TCK/SWDCLK<br>
+5 TO P400.9 TCK<br>
 7 TO R312 TO J302<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;R313 TO J301<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C308 TO VSS<br>
@@ -67,16 +67,20 @@ U32 = NXP LPC2103, ARM7TDMI-S, only 32 kB flash<br>
 4 TO VSS<br>
 5 TO U400.2 TDI<br>
 6 TO VSS<br>
-7 TO U400.3 TMS/SWDIO<br>
+7 TO U400.3 TMS<br>
 8 TO VSS<br>
-9 TO U400.5 TCK/SWDCLK<br>
+9 TO U400.5 TCK<br>
 10 TO VSS<br>
 11 TO 100 RTCK<br>
 12 TO VSS<br>
-13 TO U400.1 TDO/SWO<br>
+13 TO U400.1 TDO<br>
 14 TO VSS<br>
 15 TO 17 RESET AND RESET BUTTON<br>
 16 TO VSS<br>
-17 TO UNK. LIKELY UNPOPULATED DBGRQ<br>
+17 TO UNKNOWN. LIKELY WOULD BE DBGRQ, NOT AVAILABLE ON THE LPC2364FBD100<br>
 18 TO VSS<br>
-19 TO UNKNOWN. LIKELY UNPOPULATED DBGACK<br>
+19 TO UNKNOWN. LIKELY WOULD BE DBGACK, NOT AVAILABLE ON THE LPC2364FBD100<br>
+
+Sources:<br>
+https://www.nxp.com/part/LPC2364FBD100<br>
+https://www.nxp.com/docs/en/data-sheet/LPC2364_65_66_67_68.pdf<br>
