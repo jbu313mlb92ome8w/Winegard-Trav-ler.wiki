@@ -63,7 +63,7 @@ U32 = NXP LPC2103, ARM7TDMI-S, only 32 kB flash<br>
 #### P400 HEADER
 1 TO VDD 3.3<br>
 2 TO VDD 3.3<br>
-3 TO U400.4 TRST
+3 TO U400.4 TRST<br>
 4 TO VSS<br>
 5 TO U400.2 TDI<br>
 6 TO VSS<br>
