@@ -71,7 +71,7 @@ U32 = NXP LPC2103, ARM7TDMI-S, only 32 kB flash<br>
 8 TO VSS<br>
 9 TO U400.5 TCK<br>
 10 TO VSS<br>
-11 TO 100 RTCK<br>
+11 TO U400.100 RTCK<br>
 12 TO VSS<br>
 13 TO U400.1 TDO<br>
 14 TO VSS<br>
