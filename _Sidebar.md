@@ -3,6 +3,7 @@
 ### [Software](Software)
 - [Versions](Versions)
 - [Commands](Commands)
+- [Firmware](Firmware)
 
 ### [Hardware](Hardware)
 - [Standard](Standard)
