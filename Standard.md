@@ -3,7 +3,9 @@
 - SK-3003 (DTV Triple)
 - SK-3005 (DTV Slimline 3x LNB)
 - SK-7003 (SD)
+  - Includes GPS. Per a forum post (didn't keep the link), used to restrict service area.
 - SK-7007 (SD)
+  - Includes GPS. Per a forum post (didn't keep the link), used to restrict service area. 
 - SK-SWM3 (DTV Slimline 1x LNB)
 <br>
 
