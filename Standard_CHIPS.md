@@ -18,7 +18,7 @@ U9 = BCM BCM4515K0LEG<br>
 U20 = ALT 10M02SCU169I7G, Configuration-flash-based fabric
 - TTL/UART/OTHER(?): FPGA, N10 N11 RX TX pins.
 <br>
-U25 = NXP MK64FN1M0VLQ12, Cortex-M4 at 120 MHz, 1 MB flash, 256 kB SRAM, USB, multiple UARTs, Ethernet MAC<br>
+-U25 = NXP MK64FN1M0VLQ12, Cortex-M4 at 120 MHz, 1 MB flash, 256 kB SRAM, USB, multiple UARTs, Ethernet MAC<br>
 - SPI: SPI1 SPI2
 - TTL/UART(?): MOT
 - I2C: No label, between this chip and BCM
