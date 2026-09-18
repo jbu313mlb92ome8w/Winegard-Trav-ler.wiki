@@ -12,7 +12,7 @@
   - Per a Windergard Installer, the LG has larger motors for the larger DirectTV and Shaw reflectors. 
 - SM-0022
   - Per a Windergard Installer, the SM has smaller motors for the smaller Dish Network reflector. 
-- Also, the four digits are the password to the "Select Antenna" menu. Probably shouldn't change between LG and SM since there is a motor differences between the two units. However, it is useful if changing your satellite provider, as that is where this option lives. 
+- Also, the four digits are the password to the "Select Antenna" menu. Probably shouldn't change between LG and SM since there are motor differences between the two units. However, it is useful if changing your satellite provider, as that is where this option lives. 
   - So 2112 for the LG antenna selection menu.
   - So 0022 for the SM antenna selection menu.
 
