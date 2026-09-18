@@ -1,5 +1,6 @@
 Hardware Versions:
 - (Pending)
+- Per a Winegard Installer, unlike the standard Trav'ler there are no difference in the motors. All the turrets are the same.
 <br>
 
 Satellite Dish Hardware Package Models:
