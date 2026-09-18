@@ -7,6 +7,6 @@ Menus Tree:</br>
    - `ld` = start load
       - IT WIPES SOME PART OR ALL OF THE MEMEORY. VERY BAD. STILL RESOLVING.
    - `go` = start application
-     - Just get out of the bootloader menu already.
+     - Just get out of the bootloader menu already via power reset. Don't look at this menu
 - `mot`
 - `motorctrl`
