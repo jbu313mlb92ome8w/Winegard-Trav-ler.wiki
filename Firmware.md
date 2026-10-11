@@ -109,9 +109,9 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 JTAG: (As I connect/use, see [JTAG Header](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard_CHIPS#p400-header-aka-a-jtag-header) for full pinout)<br>
 | Column | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
 |-----|---|---|---|---|---|---|---|---|---|----|
-| Top Row | KNU | KNU | KNU | TDO | KNU | TCK | TMS | TDI | TRST | VCC |
+| Top Row | UNK | UNK | KNU | TDO | KNU | TCK | TMS | TDI | TRST | VCC |
 | Bottom Row | GND | GND | GND | GND | GND | GND | GND | GND | GND | VCC |
-
+- KNU = Known Not Used
 ## ODU
 - @1
   - Part Number 1: 2700974 Rev B
