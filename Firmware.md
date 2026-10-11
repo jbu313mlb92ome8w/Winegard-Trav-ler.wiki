@@ -13,6 +13,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - All of the 3 amp fuses are installed upside down from the factory.
 - The rear rubber feet do not need to be removed to get out the screws. Flip up the feet just enough to get the 5/64th or 2mm allen in and they can be taken out. 5/64th or 2mm fit the same for allen screw (in the kit I'm currently using).
 - Per the sticker inside the IDU, IDU stands for Interface Data Unit.
+- There the same buttons build into the PCB as there are on the metal box, plus a Reset button.
 
 #### @1
   - Part Number 1: 2700889_R2
