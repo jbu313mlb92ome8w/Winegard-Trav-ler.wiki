@@ -27,7 +27,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - 8
 
 JTAG: (As I connect/use, see [JTAG Header](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard_CHIPS#p400-header-aka-a-jtag-header) for full pinout)<br>
-| Column | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| Column | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
 |-----|---|---|---|---|---|---|---|---|---|----|
 | Top Row | KNU | KNU | KNU | TDO | KNU | TCK | TMS | TDI | TRS | VCC |
 | Bottom Row | GND | GND | GND | GND | GND | GND | GND | GND | GND | VCC |
