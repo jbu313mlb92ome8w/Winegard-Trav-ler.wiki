@@ -3,7 +3,8 @@ Will list all known available commands. May have some hidden ones. No evidence y
 <br>
 Menus Tree:
 - `bl`
-   - Reboots into bootloader. DO NOT DO IT. Save yourself the pain.<br>Reset the power and go somewhere else.<br>Even using the IDU to Reflash the firmware trick does not fix the wiped memory.
+   - Reboots into bootloader. DO NOT DO IT. Save yourself the pain.
+     - Reset the power and go somewhere else.<br>Even using the IDU to Reflash the firmware trick does not fix the wiped memory.
    - `ld` = start load
      - IT WIPES SOME PART OR ALL OF THE MEMEORY. VERY BAD. STILL RESOLVING.
    - `go` = start application
