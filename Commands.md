@@ -1,13 +1,11 @@
 Type `?` in any menu to get the help menu of where you are.<br>
-Will list all known available commands. May have some hidden ones. No evidence yet.<br><br>
-
-Menus Tree:
-- `bl`
-   - Reboots into bootloader. DO NOT DO IT. Save yourself the pain.
-     - Reset the power and go somewhere else.<br>Even using the IDU to Reflash the firmware trick does not fix the wiped memory.
-   - `ld` = start load
-     - IT WIPES SOME PART OR ALL OF THE MEMEORY. VERY BAD. STILL RESOLVING.
-   - `go` = start application
-     - Just get out of the bootloader menu already via power reset. Don't look at this menu.
-- `mot`
-- `motorctrl`
+Will list all known available commands. May have some hidden ones. No evidence yet.
+<br>
+<div>Menus Tree:</div>
+<ul style="margin-top: 0; padding-left: 1.5em;">
+<li><code>bl</code></li>
+<li><code>ld</code> = start load</li>
+<li><code>go</code> = start application</li>
+<li><code>mot</code></li>
+<li><code>motorctrl</code></li>
+</ul>
