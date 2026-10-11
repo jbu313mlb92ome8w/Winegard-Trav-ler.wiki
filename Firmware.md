@@ -8,8 +8,16 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 
 ## IDU
 - @1
+  - Part Number 1: 2700889_R2
+  - Part Number 2: 2764889_R2
+  - Board Version: APR 2014
+  - Week Year of Manufacture: 52/16
   - SW Ver: 3.00.02
 - 2
+  - Part Number 1: 2700889_R2
+  - Part Number 2: 2764889_R2
+  - Board Version: APR 2014
+  - Week Year of Manufacture: 
   - SW Ver: 3.00.02
 - 3
 - 4
@@ -18,6 +26,9 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - 7
 - 8
 
+JTAG: (As I connect/use, see [JTAG Header](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard_CHIPS#p400-header-aka-a-jtag-header)) <br>
+Top Row:    *** *** *** TDO *** TCK TMS TDI TRS VCC
+Bottom Row: GND GND GND GND GND GND GND GND GND VCC
 
 ## ODU
 - @1
