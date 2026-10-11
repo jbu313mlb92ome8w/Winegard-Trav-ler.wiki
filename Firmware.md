@@ -26,9 +26,9 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - 7
 - 8
 
-JTAG: (As I connect/use, see [JTAG Header](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard_CHIPS#p400-header-aka-a-jtag-header)) <br>
-Top Row:    *** *** *** TDO *** TCK TMS TDI TRS VCC
-Bottom Row: GND GND GND GND GND GND GND GND GND VCC
+JTAG: (As I connect/use, see [JTAG Header](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard_CHIPS#p400-header-aka-a-jtag-header) for full pinout)<br>
+Top Row:    *** *** *** TDO *** TCK TMS TDI TRS VCC<br>
+Bottom Row: GND GND GND GND GND GND GND GND GND VCC<br>
 
 ## ODU
 - @1
