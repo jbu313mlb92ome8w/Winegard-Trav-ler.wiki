@@ -112,18 +112,28 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
     - 
   - Notes: 
 
--Layout
+#### Layout
+- Display/Debug:
+  - SW Ver: 
+  - HW Ver: 3
+- Board Front:
   - Part Number 1: 
   - Part Number 2: 
   - Board Version: 
   - Large Digit: 
+   - Unknown what is represents.
+- Board Rear:
+  - Fabricator Version?: 
+    - Some components are different between boards.
+  - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 
-  - SW Ver: 
-  - HW Ver: 3
-  - OpenOCD Over Telnet:
-    - 
-    - 
-  - Notes: 
+  - Sticker: 2768889##########
+    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units. 
+- OpenOCD Over Telnet:
+  - 
+  - 
+- Notes: 
+#### slfdk
 -Prefilled v3
   - Part Number 1: 2700889_R2
   - Part Number 2: 2764889_R2
