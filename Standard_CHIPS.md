@@ -29,7 +29,7 @@ U25 = NXP MK64FN1M0VLQ12, Cortex-M4 at 120 MHz, 1 MB flash, 256 kB SRAM, USB, mu
 - TTL/UART(?): MOT<br>
 - I2C: No label, between this chip and BCM<br>
 <br>
-U32 = NXP LPC2103, ARM7TDMI-S, only 32 kB flash<br>
+U32 = NXP LPC2103F, ARM7TDMI-S, only 32 kB flash<br>
 - SPI: SPI0, a single pin
 <br>
 
