@@ -16,162 +16,257 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - There the same buttons build into the PCB as there are on the metal box, plus a Reset button.
 
 #### @1
+- Display/Debug:
+  - SW Ver: 3.00.02
+  - HW Ver: 3
+- Board Front: (Bottom Center)
   - Part Number 1: 2700889_R2
   - Part Number 2: 2764889_R2
   - Board Version: APR 2014
   - Large Digit: 2
+    - Unknown what is represents.
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: MTL M
+    - Some components are different between boards.
+  - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 52/16
+  - Sticker: 2768889##########
+    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
+- OpenOCD Over Telnet:
+  - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
+  - dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Checksum: 
+- Notes: Bad screen.
+
+#### 2
+- Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
-  - OpenOCD Over Telnet:
-    - 
-    - 
-  - Notes: Bad Screen
-- 2
+- Board Front: (Bottom Center)
   - Part Number 1: 2700889_R2
   - Part Number 2: 2764889_R2
   - Board Version: APR 2014
-  - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Unknown what is represents.
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Some components are different between boards.
+  - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 46/20
+  - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
+    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
+- OpenOCD Over Telnet:
+  - `dump_image idu_2_v3.00.02_oe.bin 0x0 0x20000`
+  - dumped 131072 bytes in 2.811000s (45.535 KiB/s)
+  - Checksum: 
+- Notes: 
+
+#### 3
+- Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
-  - OpenOCD Over Telnet:
-    - dump_image idu_2_v3.00.02_oe.bin 0x0 0x20000
-    - dumped 131072 bytes in 2.811000s (45.535 KiB/s)
-  - Notes: 
-- 3
+- Board Front: (Bottom Center)
   - Part Number 1: 2700889_R2
   - Part Number 2: 2764889_R2
   - Board Version: APR 2014
-  - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Unknown what is represents.
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Some components are different between boards.
+  - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 12/18
+  - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
+    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
+- OpenOCD Over Telnet:
+  - `dump_image idu_3_v3.00.02_oe.bin 0x0 0x20000`
+  - dumped 131072 bytes in 2.819000s (45.406 KiB/s)
+  - Checksum: 
+- Notes: Brand New/Never Used?
+
+#### 4
+- Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
-  - OpenOCD Over Telnet:
-    - dump_image idu_3_v3.00.02_oe.bin 0x0 0x20000
-    - dumped 131072 bytes in 2.819000s (45.406 KiB/s)
-  - Notes: Brand New/Never Used?
-- 4
+- Board Front: (Bottom Center)
   - Part Number 1: 2700889_R2
   - Part Number 2: 2764889_R2
   - Board Version: APR 2014
   - Large Digit: 1
+    - Unknown what is represents.
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: STM-5
+    - Some components are different between boards.
+  - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 06/21
+  - Sticker: 2768889#########
+    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
+- OpenOCD Over Telnet: 
+  - dump_image idu_4_v3.00.02_oe.bin 0x0 0x20000
+  - dumped 131072 bytes in 2.783000s (45.994 KiB/s)
+  - Checksum: 
+- Notes: Mechanical removal of adhesive.
+
+#### 5
+- Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
-  - OpenOCD Over Telnet:
-    - dump_image idu_4_v3.00.02_oe.bin 0x0 0x20000
-    - dumped 131072 bytes in 2.783000s (45.994 KiB/s)
-  - Notes: Mechanical removal of adhesive.
-- 5
+- Board Front: (Bottom Center)
   - Part Number 1: 2700889_R2
   - Part Number 2: 2764889_R2
   - Board Version: APR 2014
   - Large Digit : 2
+    - Unknown what is represents.
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: STM-5
+    - Some components are different between boards.
+  - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 18/20
+  - Sticker: 2768889#########
+    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
+- OpenOCD Over Telnet:
+  - `dump_image idu_5_v3.00.02_oe.bin 0x0 0x20000`
+  - dumped 131072 bytes in 2.803000s (45.665 KiB/s)
+  - Checksum: 
+- Notes: Likely opened previously as the only rear rubber feet are missing (the ones in the way of the screws).
+
+#### 6
+- Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
-  - OpenOCD Over Telnet:
-    - dump_image idu_5_v3.00.02_oe.bin 0x0 0x20000
-    - dumped 131072 bytes in 2.803000s (45.665 KiB/s)
-  - Notes: Likely opened previously as the only rear rubber feet are missing (the ones in the way of the screws).
-- 6
-  - Part Number 1: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Part Number 2: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Board Version: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+- Board Front: (Bottom Center)
+  - Part Number 1: 2700889_R2
+  - Part Number 2: 2764889_R2
+  - Board Version: APR 2014
   - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Unknown what is represents.
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Some components are different between boards.
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
+    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
+- OpenOCD Over Telnet:
+  - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
+  - dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Checksum: 
+- Notes: 
+
+#### 7
+- Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
-  - OpenOCD Over Telnet:
-    - 
-    - 
-  - Notes: 
-- 7
-  - Part Number 1: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Part Number 2: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Board Version: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+- Board Front: (Bottom Center)
+  - Part Number 1: 2700889_R2
+  - Part Number 2: 2764889_R2
+  - Board Version: APR 2014
   - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - SW Ver: 1.!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Unknown what is represents.
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Some components are different between boards.
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
+    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
+- OpenOCD Over Telnet:
+  - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
+  - dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Checksum: 
+- Notes: 
+
+#### 8
+- Display/Debug:
+  - SW Ver: 3.00.02
   - HW Ver: 3
-  - OpenOCD Over Telnet:
-    - 
-    - 
-  - Notes: 
-- 8
-  - Part Number 1: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Part Number 2: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Board Version: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+- Board Front: (Bottom Center)
+  - Part Number 1: 2700889_R2
+  - Part Number 2: 2764889_R2
+  - Board Version: APR 2014
   - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - SW Ver: 1.!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - HW Ver: 3
-  - OpenOCD Over Telnet:
-    - 
-    - 
-  - Notes: 
+    - Unknown what is represents.
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Some components are different between boards.
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
+    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
+- OpenOCD Over Telnet:
+  - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
+  - dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Checksum: 
+- Notes: 
 
 #### Layout
 - Display/Debug:
   - SW Ver: 
   - HW Ver: 3
-- Board Front:
+- Board Front: (Bottom Center)
   - Part Number 1: 
   - Part Number 2: 
   - Board Version: 
   - Large Digit: 
-   - Unknown what is represents.
-- Board Rear:
+    - Unknown what is represents.
+- Board Rear: (Bottom Left)
   - Fabricator Version?: 
     - Some components are different between boards.
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 
-  - Sticker: 2768889##########
+  - Sticker: 2768889#########
     - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
 - OpenOCD Over Telnet:
   - `dump_image`
   - dumped
+  - Checksum: 
 - Notes: 
 
-#### slfdk
--Prefilled v3
+#### Prefilled v3
+- Display/Debug:
+  - SW Ver: 3.00.02
+  - HW Ver: 3
+- Board Front: (Bottom Center)
   - Part Number 1: 2700889_R2
   - Part Number 2: 2764889_R2
   - Board Version: APR 2014
   - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - SW Ver: 3.00.02
-  - HW Ver: 3
-  - OpenOCD Over Telnet:
-    - !!!!!!!!!!!!!!!!!!!!!!!!!!
-    - !!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Notes: 
+    - Unknown what is represents.
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Some components are different between boards.
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
+    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
+- OpenOCD Over Telnet:
+  - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
+  - dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Checksum: 
+- Notes: 
 
-  - Part Number 1: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Part Number 2: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Board Version: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+#### Prefilled v1
+- Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
-  - OpenOCD Over Telnet:
-    - !!!!!!!!!!!!!!!!!!!!!!!!!!
-    - !!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Notes: 
--Prefilled v1
+- Board Front: (Bottom Center)
   - Part Number 1: 2700889_R2
   - Part Number 2: 2764889_R2
   - Board Version: APR 2014
   - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - SW Ver: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - HW Ver: 3
-  - OpenOCD Over Telnet:
-    - !!!!!!!!!!!!!!!!!!!!!!!!!!
-    - !!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Notes: 
-
+    - Unknown what is represents.
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Some components are different between boards.
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
+    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
+- OpenOCD Over Telnet:
+  - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
+  - dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Checksum: 
+- Notes: 
 
 JTAG: (As I connect/use, see [JTAG Header](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard_CHIPS#p400-header-aka-a-jtag-header) for full pinout)<br>
 | Column | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
