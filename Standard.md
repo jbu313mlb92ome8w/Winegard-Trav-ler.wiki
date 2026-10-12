@@ -1,4 +1,4 @@
-## Satellite Dish Hardware Package Models:
+## Satellite Dish Packages:
 - SK-1000 (DN/BTV 1000)
 - SK-3003 (DTV Triple)
 - SK-3005 (DTV Slimline 3x LNB)
