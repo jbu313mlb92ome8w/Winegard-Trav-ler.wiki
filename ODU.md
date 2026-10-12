@@ -29,6 +29,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Fabricator Version?: MTL M
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 51/16
+  - Sticker: NA
 - Chips:
   - PCPU: NXP MK64FN1M0VLQ12
   - SCPU: NXP LPC2103F
@@ -57,7 +58,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Fabricator Version?: STM-5
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 08/21
-  - Sticker: SWD31135
+  - Sticker: SWD#####
 - Chips:
   - PCPU: NXP MK64FN1M0VLQ12
   - SCPU: NXP LPC2103F
@@ -84,7 +85,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Fabricator Version?: MTL M
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 45/19
-  - Sticker:
+  - Sticker: SWD#####
 - Chips:
   - PCPU: NXP MK64FN1M0VLQ12
   - SCPU: NXP LPC2103F
@@ -111,7 +112,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Fabricator Version?: MTL M
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 18/18
-  - Sticker: SWD06827
+  - Sticker: SWD#####
 - Chips:
   - PCPU: NXP MK64FN1M0VLQ12
   - SCPU: NXP LPC2103F
@@ -135,7 +136,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Board Version: NOV 2012
   - Large Digit: NA
 - Board Front: (Top Center)
-  - Sticker: SWM40623
+  - Sticker: SWM#####
 - Board Rear: (Center Center)
   - Fabricator Version?: MTL M
   - UL PCB Flammability Rating: 94V-0
@@ -172,7 +173,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Fabricator Version?: STM-5
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 46/19
-  - Sticker:
+  - Sticker: SWD#####
 - Chips:
   - PCPU: NXP MK64FN1M0VLQ12
   - SCPU: NXP LPC2103F
