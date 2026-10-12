@@ -209,52 +209,10 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Sticker: 2768889#########
 - OpenOCD Over Telnet:
   - `dump_image`
-  - dumped
+    - `dumped`
   - Checksum: ``
 - Notes:
-  - !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-#### IDU: Prefilled v3
-- Display/Debug:
-  - SW Ver: 3.00.02
-  - HW Ver: 3
-- Board Front: (Bottom Center)
-  - Part Number 1: 2700889_R2
-  - Part Number 2: 2764889_R2
-  - Board Version: APR 2014
-  - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-- Board Rear: (Bottom Left)
-  - Fabricator Version?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - UL PCB Flammability Rating: 94V-0
-  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
-- OpenOCD Over Telnet:
-  - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
-    - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
-  - Checksum: ``
-- Notes:
-  - !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-#### IDU: Prefilled v1
-- Display/Debug:
-  - SW Ver: 3.00.02
-  - HW Ver: 3
-- Board Front: (Bottom Center)
-  - Part Number 1: 2700889_R2
-  - Part Number 2: 2764889_R2
-  - Board Version: APR 2014
-  - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-- Board Rear: (Bottom Left)
-  - Fabricator Version?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - UL PCB Flammability Rating: 94V-0
-  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
-- OpenOCD Over Telnet:
-  - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
-    - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
-  - Checksum: ``
-- Notes:
-  - !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - ""
 
 #### JTAG: (As I connect/use, see [JTAG Header](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard_CHIPS#p400-header-aka-a-jtag-header) for full pinout)<br>
 | Column | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
