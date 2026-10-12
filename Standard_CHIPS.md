@@ -1,3 +1,9 @@
+# For ODU Board with these Numbers:
+- Part Number 1: 2700974 Rev B
+- Part Number 2: 2762974
+- Part Number 3: 2766974
+- Board Version: MAR 2016
+
 ## IDU
 U100 = TI SN65176B, RS-485 Differential Bus Transceiver<br>
 U101 = TI SN65176B, RS-485 Differential Bus Transceiver<br>
