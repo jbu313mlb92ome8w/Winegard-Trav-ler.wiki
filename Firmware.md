@@ -63,7 +63,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
     - `dumped 131072 bytes in 2.811000s (45.535 KiB/s)`
   - Checksum: ``
 - Notes:
-  - 
+  - NA
 
 #### IDU: 3
 - Display/Debug:
@@ -169,7 +169,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
     - `dumped 131072 bytes in 2.796000s (45.780 KiB/s)`
   - Checksum: ``
 - Notes:
-  - 
+  - NA
 
 #### IDU: 8
 - Display/Debug:
@@ -212,7 +212,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - dumped
   - Checksum: ``
 - Notes:
-  - 
+  - !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 #### IDU: Prefilled v3
 - Display/Debug:
@@ -233,7 +233,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
   - Checksum: ``
 - Notes:
-  - 
+  - !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 #### IDU: Prefilled v1
 - Display/Debug:
@@ -254,7 +254,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
   - Checksum: ``
 - Notes:
-  - 
+  - !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 #### JTAG: (As I connect/use, see [JTAG Header](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard_CHIPS#p400-header-aka-a-jtag-header) for full pinout)<br>
 | Column | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
@@ -303,12 +303,12 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 #### ODU: 6
 
 #### ODU: Layout
-  - Part Number 1: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Part Number 2: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Part Number 3: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Board Version: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - SW Ver: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - HW Ver: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Part Number 1: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Part Number 2: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Part Number 3: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Board Version: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - SW Ver: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - HW Ver: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 - Notes:
-  -
+  - !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
