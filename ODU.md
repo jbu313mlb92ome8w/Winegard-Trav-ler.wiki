@@ -210,5 +210,5 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Large: !!!!!!!##########
   - Background: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 - Motor Hardware: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Notes:
+- Notes:
   - !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
