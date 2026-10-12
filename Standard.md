@@ -1,4 +1,4 @@
-## Hardware Versions:
+## Satellite Dish Hardware Package Models:
 - SK-1000 (DN/BTV 1000)
 - SK-3003 (DTV Triple)
 - SK-3005 (DTV Slimline 3x LNB)
@@ -9,7 +9,7 @@
 - SK-SWM3 (DTV Slimline 1x LNB)
 <br>
 
-## Satellite Dish Hardware Package Models:
+## Hardware Versions:
 - LG-2112
   - Per a Windergard Installer, the LG has larger motors for the larger DirectTV and Shaw reflectors. 
 - SM-0022
