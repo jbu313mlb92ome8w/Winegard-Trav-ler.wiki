@@ -15,7 +15,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - Per the sticker inside the IDU, IDU stands for Interface Data Unit.
 - There the same buttons build into the PCB as there are on the metal box, plus a Reset button.
 
-### The Good Stuff
+### The Good Stuff:
 
 #### IDU: @1
 - Display/Debug:
