@@ -218,7 +218,8 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 | Top Row | UNK | UNK | KNU | TDO | KNU | TCK | TMS | TDI | TRST | VCC |
 | Bottom Row | GND | GND | GND | GND | GND | GND | GND | GND | GND | VCC |
 - KNU = Known Not Used
-- TR: bu ye wh gr wh rd
-- BR: ba
+-My wires
+  - TR: BU YE WH GR WH RD
+  - BR: BA
 
 Extracted firmware from PN: 2768889, the sticker on the IDU. SM or LG models do not matter as that relates to the ODU.
