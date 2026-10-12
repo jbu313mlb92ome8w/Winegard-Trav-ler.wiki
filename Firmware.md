@@ -13,7 +13,9 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - All of the 3 amp fuses are installed upside down from the factory.
 - The rear rubber feet do not need to be removed to get out the screws. Flip up the feet just enough to get the 5/64th or 2mm allen in and they can be taken out. 5/64th or 2mm fit the same for allen screw (in the kit I'm currently using).
 - Per the sticker inside the IDU, IDU stands for Interface Data Unit.
-- There the same buttons build into the PCB as there are on the metal box, plus a Reset button.
+- There the same buttons build into the PCB as there are on the enclosure, plus a Reset button.
+- The sticker on the bottom of the enclosure matches the internal sticker.
+- I believe the #s after the "Part Number 1" on the PCB are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
 
 ### The Good Stuff:
 
@@ -33,7 +35,6 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 52/16
   - Sticker: 2768889##########
-    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
 - OpenOCD Over Telnet:
   - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
@@ -56,7 +57,6 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 46/20
   - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
-    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
 - OpenOCD Over Telnet:
   - `dump_image idu_2_v3.00.02_oe.bin 0x0 0x20000`
     - `dumped 131072 bytes in 2.811000s (45.535 KiB/s)`
@@ -79,7 +79,6 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 12/18
   - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
-    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
 - OpenOCD Over Telnet:
   - `dump_image idu_3_v3.00.02_oe.bin 0x0 0x20000`
     - `dumped 131072 bytes in 2.819000s (45.406 KiB/s)`
@@ -102,7 +101,6 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 06/21
   - Sticker: 2768889#########
-    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
 - OpenOCD Over Telnet: 
   - `dump_image idu_4_v3.00.02_oe.bin 0x0 0x20000`
     - `dumped 131072 bytes in 2.783000s (45.994 KiB/s)`
@@ -125,7 +123,6 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 18/20
   - Sticker: 2768889#########
-    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
 - OpenOCD Over Telnet:
   - `dump_image idu_5_v3.00.02_oe.bin 0x0 0x20000`
     - `dumped 131072 bytes in 2.803000s (45.665 KiB/s)`
@@ -148,7 +145,6 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
   - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
-    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
 - OpenOCD Over Telnet:
   - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
@@ -171,7 +167,6 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
   - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
-    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
 - OpenOCD Over Telnet:
   - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
@@ -194,8 +189,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
   - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
-    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
-- OpenOCD Over Telnet:
+- OpenOCD Over Telnet:Sticker
   - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
   - Checksum: ``
@@ -217,7 +211,6 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 
   - Sticker: 2768889#########
-    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
 - OpenOCD Over Telnet:
   - `dump_image`
   - dumped
@@ -240,7 +233,6 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
   - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
-    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
 - OpenOCD Over Telnet:
   - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
@@ -263,7 +255,6 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
   - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
-    - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
 - OpenOCD Over Telnet:
   - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
@@ -280,6 +271,10 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - BR: ba
 
 ## ODU
+### Fun Facts:
+-The IDU Metal PCB Cover Sticker lists the satellite package. See [https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard#satellite-dish-hardware-package-models](Satellite Dish Packages) for the list.
+
+### The Good Stuff
 #### ODU: @1
 - Display/Debug:
   - SW Ver: UNKNOWN
@@ -297,8 +292,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
     - Some components are different between boards.
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 51/16
--IDU Metal PCB Cover Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
- - Sticker has satellite package. See [https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard#satellite-dish-hardware-package-models](Satellite Dish Packages) for list.
+-IDU Metal PCB Cover Sticker: SK-1000
 - Notes: 
   - Any unknowns are from the `bl` with the `ld` commands were used. DO NOT DO THAT!
   - A hex of "deadbeef" was used somewhere in the version info. Probably a checksum.
