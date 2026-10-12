@@ -1,4 +1,4 @@
-# For ODU Board with these Numbers:
+# Traces are verified for the ODU Board with these Numbers:
 - Part Number 1: 2700974 Rev B
 - Part Number 2: 2762974
 - Part Number 3: 2766974
