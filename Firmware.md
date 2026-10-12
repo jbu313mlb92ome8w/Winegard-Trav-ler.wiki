@@ -104,7 +104,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Sticker: 2768889#########
     - I believe the # are a serial number. The "IDU Serial #" in the IDU menu shows "UNPROGRAMMED"; likely to streamline mass programming of the units.
 - OpenOCD Over Telnet: 
-  - dump_image idu_4_v3.00.02_oe.bin 0x0 0x20000
+  - `dump_image idu_4_v3.00.02_oe.bin 0x0 0x20000`
     - `dumped 131072 bytes in 2.783000s (45.994 KiB/s)`
   - Checksum: ``
 - Notes: Mechanical removal of adhesive.
