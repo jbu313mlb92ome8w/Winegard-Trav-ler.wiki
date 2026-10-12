@@ -282,27 +282,35 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 ## ODU
 #### ODU: @1
 - Display/Debug:
-  - SW Ver: 
+  - SW Ver: UNKNOWN
   - HW Ver: 
 - Board Front: (Bottom Center)
   - Part Number 1: 2700974 Rev B
   - Part Number 2: 2762974
   - Part Number 3: 2766974
   - Board Version: MAR 2016
+  - Large Digit: 2
+    - Bottom Left of board.
+    - Unknown what is represents.
 - Board Rear: (Top Left)
-  - Fabricator Version?: 
+  - Fabricator Version?: MTL M
     - Some components are different between boards.
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 51/16
-IDU Metal PCB Cover Sticker: 
+-IDU Metal PCB Cover Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
  - Sticker has satellite package. See [https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard#satellite-dish-hardware-package-models](Satellite Dish Packages) for list.
 - Notes: 
-  - Lots of unknowns as the `bl` with the `ld` commands were used. DO NOT DO THAT!
+  - Any unknowns are from the `bl` with the `ld` commands were used. DO NOT DO THAT!
   - A hex of "deadbeef" was used somewhere in the version info. Probably a checksum.
+
 #### ODU: 2
+
 #### ODU: 3
+
 #### ODU: 4
+
 #### ODU: 5
+
 #### ODU: 6
 
 - Layout
