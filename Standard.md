@@ -11,9 +11,11 @@
 
 ## Hardware Versions:
 - LG-2112
-  - Per a Windergard Installer, the LG has larger motors for the larger DirectTV and Shaw reflectors. 
+  - Per a Windergard Installer, the LG has larger motors for the larger DirectTV and Shaw reflectors.
+  - Can be converted to the smaller Dish network satellite package.
 - SM-0022
-  - Per a Windergard Installer, the SM has smaller motors for the smaller Dish Network reflector. 
+  - Per a Windergard Installer, the SM has smaller motors for the smaller Dish Network reflector.
+  - Can NOT be converted to the other satellite packages as the smaller EL motor can not support the extra weight.
 - Also, the four digits are the password to the "Select Antenna" menu. Probably shouldn't change between LG and SM since there are motor differences between the two units. However, it is useful if changing your satellite provider, as that is where this option lives. 
   - So 2112 for the LG antenna selection menu.
   - So 0022 for the SM antenna selection menu.
