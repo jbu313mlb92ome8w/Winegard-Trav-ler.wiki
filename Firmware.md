@@ -270,7 +270,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Checksum: ``
 - Notes: 
 
-JTAG: (As I connect/use, see [JTAG Header](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard_CHIPS#p400-header-aka-a-jtag-header) for full pinout)<br>
+#### JTAG: (As I connect/use, see [JTAG Header](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard_CHIPS#p400-header-aka-a-jtag-header) for full pinout)<br>
 | Column | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
 |-----|---|---|---|---|---|---|---|---|---|----|
 | Top Row | UNK | UNK | KNU | TDO | KNU | TCK | TMS | TDI | TRST | VCC |
@@ -278,23 +278,31 @@ JTAG: (As I connect/use, see [JTAG Header](https://github.com/jbu313mlb92ome8w/W
 - KNU = Known Not Used
 - TR: bu ye wh gr wh rd
 - BR: ba
+
 ## ODU
-- @1
+#### @1
+- Display/Debug:
+  - SW Ver: 
+  - HW Ver: 
+- Board Front: (Bottom Center)
   - Part Number 1: 2700974 Rev B
   - Part Number 2: 2762974
   - Part Number 3: 2766974
   - Board Version: MAR 2016
+- Board Rear: (Top Left)
+  - Fabricator Version?: 
+    - Some components are different between boards.
+  - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 51/16
-  - SW Ver: 
-  - HW Ver: 
-  - Notes: 
-    - Lots of unknowns as the `bl` with the `ld` commands were used. DO NOT DO THAT!
-    - A hex of "deadbeef" was used somewhere in the version info. Probably a checksum.
-- 2
-- 3
-- 4
-- 5
-- 6
+IDU Metal PCB Cover Sticker: 
+- Notes: 
+  - Lots of unknowns as the `bl` with the `ld` commands were used. DO NOT DO THAT!
+  - A hex of "deadbeef" was used somewhere in the version info. Probably a checksum.
+#### 2
+#### 3
+#### 4
+#### 5
+#### 6
 
 - Layout
   - Part Number 1: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
