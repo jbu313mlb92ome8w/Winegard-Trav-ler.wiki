@@ -7,7 +7,7 @@ The bin files are labeled as follows:<br>
 IDU and ODU numbers do not correspond to each other unless there is a `@` with the numbers.<br>
 
 ## Fun Facts:
-- The IDU Metal PCB Cover Sticker lists the satellite package. See [https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard#satellite-dish-hardware-package-models](Satellite Dish Packages) for the list.
+- The ODU Metal PCB Cover Sticker lists the satellite package. See [https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard#satellite-dish-hardware-package-models](Satellite Dish Packages) for the list.
 - The it is no know what "Large Digit" represents but varies on the boards. Maybe a work shift number, but is not near the other manufacture info.
 
 ## The Good Stuff
