@@ -37,7 +37,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - OpenOCD Over Telnet:
   - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
-  - Checksum: 
+  - Checksum: ``
 - Notes: Bad screen.
 
 #### IDU: 2
@@ -60,7 +60,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - OpenOCD Over Telnet:
   - `dump_image idu_2_v3.00.02_oe.bin 0x0 0x20000`
     - `dumped 131072 bytes in 2.811000s (45.535 KiB/s)`
-  - Checksum: 
+  - Checksum: ``
 - Notes: 
 
 #### IDU: 3
@@ -83,7 +83,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - OpenOCD Over Telnet:
   - `dump_image idu_3_v3.00.02_oe.bin 0x0 0x20000`
     - `dumped 131072 bytes in 2.819000s (45.406 KiB/s)`
-  - Checksum: 
+  - Checksum: ``
 - Notes: Brand New/Never Used?
 
 #### IDU: 4
@@ -106,7 +106,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - OpenOCD Over Telnet: 
   - dump_image idu_4_v3.00.02_oe.bin 0x0 0x20000
     - `dumped 131072 bytes in 2.783000s (45.994 KiB/s)`
-  - Checksum: 
+  - Checksum: ``
 - Notes: Mechanical removal of adhesive.
 
 #### IDU: 5
@@ -129,7 +129,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - OpenOCD Over Telnet:
   - `dump_image idu_5_v3.00.02_oe.bin 0x0 0x20000`
     - `dumped 131072 bytes in 2.803000s (45.665 KiB/s)`
-  - Checksum: 
+  - Checksum: ``
 - Notes: Likely opened previously as the only rear rubber feet are missing (the ones in the way of the screws).
 
 #### IDU: 6
@@ -152,7 +152,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - OpenOCD Over Telnet:
   - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
-  - Checksum: 
+  - Checksum: ``
 - Notes: 
 
 #### IDU: 7
@@ -175,7 +175,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - OpenOCD Over Telnet:
   - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
-  - Checksum: 
+  - Checksum: ``
 - Notes: 
 
 #### IDU: 8
@@ -198,7 +198,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - OpenOCD Over Telnet:
   - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
-  - Checksum: 
+  - Checksum: ``
 - Notes: 
 
 #### IDU: Layout
@@ -221,7 +221,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - OpenOCD Over Telnet:
   - `dump_image`
   - dumped
-  - Checksum: 
+  - Checksum: ``
 - Notes: 
 
 #### IDU: Prefilled v3
@@ -244,7 +244,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - OpenOCD Over Telnet:
   - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
-  - Checksum: 
+  - Checksum: ``
 - Notes: 
 
 #### IDU: Prefilled v1
@@ -267,7 +267,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - OpenOCD Over Telnet:
   - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
     - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
-  - Checksum: 
+  - Checksum: ``
 - Notes: 
 
 JTAG: (As I connect/use, see [JTAG Header](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard_CHIPS#p400-header-aka-a-jtag-header) for full pinout)<br>
