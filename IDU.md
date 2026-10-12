@@ -220,3 +220,5 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - KNU = Known Not Used
 - TR: bu ye wh gr wh rd
 - BR: ba
+
+Extracted firmware from PN: 2768889, the sticker on the IDU. SM or LG models do not matter as that relates to the ODU.
