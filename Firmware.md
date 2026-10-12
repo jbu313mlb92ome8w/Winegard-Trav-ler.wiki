@@ -15,7 +15,9 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - Per the sticker inside the IDU, IDU stands for Interface Data Unit.
 - There the same buttons build into the PCB as there are on the metal box, plus a Reset button.
 
-#### @1
+### The Good Stuff
+
+#### IDU: @1
 - Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
@@ -38,7 +40,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Checksum: 
 - Notes: Bad screen.
 
-#### 2
+#### IDU: 2
 - Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
@@ -61,7 +63,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Checksum: 
 - Notes: 
 
-#### 3
+#### IDU: 3
 - Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
@@ -84,7 +86,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Checksum: 
 - Notes: Brand New/Never Used?
 
-#### 4
+#### IDU: 4
 - Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
@@ -107,7 +109,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Checksum: 
 - Notes: Mechanical removal of adhesive.
 
-#### 5
+#### IDU: 5
 - Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
@@ -130,7 +132,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Checksum: 
 - Notes: Likely opened previously as the only rear rubber feet are missing (the ones in the way of the screws).
 
-#### 6
+#### IDU: 6
 - Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
@@ -153,7 +155,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Checksum: 
 - Notes: 
 
-#### 7
+#### IDU: 7
 - Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
@@ -176,7 +178,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Checksum: 
 - Notes: 
 
-#### 8
+#### IDU: 8
 - Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
@@ -199,7 +201,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Checksum: 
 - Notes: 
 
-#### Layout
+#### IDU: Layout
 - Display/Debug:
   - SW Ver: 
   - HW Ver: 3
@@ -222,7 +224,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Checksum: 
 - Notes: 
 
-#### Prefilled v3
+#### IDU: Prefilled v3
 - Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
@@ -245,7 +247,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Checksum: 
 - Notes: 
 
-#### Prefilled v1
+#### IDU: Prefilled v1
 - Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
