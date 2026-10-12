@@ -8,7 +8,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 
 ## IDU
 
-#### Fun Facts:
+### Fun Facts:
 - For easier PCB extraction remove fuse before removing allen screws. The fuses are difficult to remove. 
 - All of the 3 amp fuses are installed upside down from the factory.
 - The rear rubber feet do not need to be removed to get out the screws. Flip up the feet just enough to get the 5/64th or 2mm allen in and they can be taken out. 5/64th or 2mm fit the same for allen screw (in the kit I'm currently using).
