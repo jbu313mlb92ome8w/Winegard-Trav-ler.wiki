@@ -1,4 +1,4 @@
-See `Code` page for available known `.bin` files.<br>
+See [IDU](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/tree/main/IDU) for the IDU `.bin`s and related files broke down per IDU.<br>
 The bin files are labeled as follows:<br>
 (IDU/ODU)_(#)_(ver)_(oe/pf).bin<br>
   - "oe" is for `.bin` files that have not used (to my knowledge) the "Reflash Mode" on the IDU.
@@ -7,7 +7,6 @@ The bin files are labeled as follows:<br>
 IDU and ODU numbers do not correspond to each other unless there is a `@` with the numbers.<br>
 
 ## Fun Facts:
-- See [IDU](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/tree/main/IDU) for the IDU `.bin`s and related files broke down per IDU. 
 - For easier PCB extraction remove fuse before removing allen screws. The fuses are difficult to remove. 
 - All of the 3 amp fuses are installed upside down from the factory.
 - The rear rubber feet do not need to be removed to get out the screws. Flip up the feet just enough to get the 5/64th or 2mm allen in and they can be taken out. 5/64th or 2mm fit the same for allen screw (in the kit I'm currently using).
