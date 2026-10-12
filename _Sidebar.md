@@ -4,6 +4,8 @@
 - [Versions](Versions)
 - [Commands](Commands)
 - [Firmware](Firmware)
+  - [IDU](IDU)
+  - [ODU](ODU)
 
 ### [Hardware](Hardware)
 - [Standard](Standard)
