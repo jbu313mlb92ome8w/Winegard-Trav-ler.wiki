@@ -37,7 +37,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - ODU Metal PCB Cover Sticker:
   - Arrow: SK-1000~################
   - Large: 2765974##########
-  - Background: NA
+    - Background: NA
 - Motor Hardware: SM-0022
 - Notes: 
   - Any unknowns are from the `bl` with the `ld` commands were used. DO NOT DO THAT!
@@ -66,7 +66,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - ODU Metal PCB Cover Sticker:
   - Arrow: SKM-300~################
   - Large: 2769989##########
-  - Background: NA
+    - Background: NA
 - Motor Hardware: LG-2112
 - Notes:
 
@@ -93,7 +93,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - ODU Metal PCB Cover Sticker:
   - Arrow: SK-SWM3~################
   - Large: 2769989##########
-  - Background: NA
+    - Background: NA
 - Motor Hardware: LG-2112
 - Notes:
 
@@ -120,7 +120,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - ODU Metal PCB Cover Sticker:
   - Arrow: SK-SWM3~################
   - Large: 2769989##########
-  - Background: Blue
+    - Background: Blue
 - Motor Hardware: LG-2112
 - Notes:
 
@@ -150,7 +150,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - ODU Metal PCB Cover Sticker:
   - Arrow: SK-1000~################
   - Large: 2764754##########
-  - Background: Blue
+    - Background: Blue
 - Motor Hardware: SM-0022
 - Notes:
   - This board is fascinating. Completely different from the board versions of 2016 onwards.
@@ -181,7 +181,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - ODU Metal PCB Cover Sticker:
   - Arrow: SK-1000~################
   - Large: 2769989##########
-  - Background: Red
+    - Background: Red
 - Motor Hardware: SM-0022
 - Notes:
 
@@ -208,7 +208,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - ODU Metal PCB Cover Sticker:
   - Arrow: !!!!!!!~################
   - Large: !!!!!!!##########
-  - Background: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Background: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 - Motor Hardware: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 - Notes:
   - !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
