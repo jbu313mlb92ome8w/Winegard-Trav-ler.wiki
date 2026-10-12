@@ -280,7 +280,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - BR: ba
 
 ## ODU
-#### @1
+#### ODU: @1
 - Display/Debug:
   - SW Ver: 
   - HW Ver: 
@@ -295,14 +295,15 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 51/16
 IDU Metal PCB Cover Sticker: 
+ - Sticker has satellite package. See [https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard#satellite-dish-hardware-package-models](Satellite Dish Packages) for list.
 - Notes: 
   - Lots of unknowns as the `bl` with the `ld` commands were used. DO NOT DO THAT!
   - A hex of "deadbeef" was used somewhere in the version info. Probably a checksum.
-#### 2
-#### 3
-#### 4
-#### 5
-#### 6
+#### ODU: 2
+#### ODU: 3
+#### ODU: 4
+#### ODU: 5
+#### ODU: 6
 
 - Layout
   - Part Number 1: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
