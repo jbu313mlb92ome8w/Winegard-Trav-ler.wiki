@@ -50,12 +50,12 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Part Number 1: 2700889_R2
   - Part Number 2: 2764889_R2
   - Board Version: APR 2014
-  - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Large Digit: 2
 - Board Rear: (Bottom Left)
-  - Fabricator Version?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Fabricator Version?: STM-5
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 46/20
-  - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
+  - Sticker: 2768889##########
 - OpenOCD Over Telnet:
   - `dump_image idu_2_v3.00.02_oe.bin 0x0 0x20000`
     - `dumped 131072 bytes in 2.811000s (45.535 KiB/s)`
@@ -71,12 +71,12 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Part Number 1: 2700889_R2
   - Part Number 2: 2764889_R2
   - Board Version: APR 2014
-  - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Large Digit: 2
 - Board Rear: (Bottom Left)
-  - Fabricator Version?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Fabricator Version?: MTL M
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 12/18
-  - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!##########
+  - Sticker: 2768889##########
 - OpenOCD Over Telnet:
   - `dump_image idu_3_v3.00.02_oe.bin 0x0 0x20000`
     - `dumped 131072 bytes in 2.819000s (45.406 KiB/s)`
