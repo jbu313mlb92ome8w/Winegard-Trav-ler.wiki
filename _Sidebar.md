@@ -4,8 +4,8 @@
 - [Versions](Versions)
 - [Commands](Commands)
 - [Boards](Boards)
-  - [IDU](Boards/IDU)
-  - [ODU](Boards/ODU)
+  - [IDU](IDU)
+  - [ODU](ODU)
 
 ### [Hardware](Hardware)
 - [Standard](Standard)
