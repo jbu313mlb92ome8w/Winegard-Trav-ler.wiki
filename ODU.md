@@ -17,7 +17,9 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 #### ODU: @1
 - Display/Debug:
   - SW Ver: UNKNOWN
-  - HW Ver: 
+    - Pulls from ODU>`header` "Software Version:"
+  - HW Ver: UNKNOWN
+    - Pulls from ODU>`id` "Board Rev:"
 - Board Front: (Bottom Center)
   - Part Number 1: 2700974 Rev B
   - Part Number 2: 2762974
@@ -46,8 +48,10 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 
 #### ODU: 2
 - Display/Debug:
-  - SW Ver: 
-  - HW Ver: 
+  - SW Ver: 1.12.68
+    - Pulls from ODU>`header` "Software Version:"
+  - HW Ver: Rev 6
+    - Pulls from ODU>`id` "Board Rev:"
 - Board Front: (Bottom Center)
   - Part Number 1: 2700989 Rev A
   - Part Number 2: 2762989
@@ -73,8 +77,10 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 
 #### ODU: 3
 - Display/Debug:
-  - SW Ver: 
-  - HW Ver: 
+  - SW Ver: 1.12.68
+    - Pulls from ODU>`header` "Software Version:"
+  - HW Ver: Rev 6
+    - Pulls from ODU>`id` "Board Rev:"
 - Board Front: (Bottom Center)
   - Part Number 1: 2700989 Rev A
   - Part Number 2: 2762989
@@ -100,8 +106,10 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 
 #### ODU: 4
 - Display/Debug:
-  - SW Ver: 
-  - HW Ver: 
+  - SW Ver: 1.12.23
+    - Pulls from ODU>`header` "Software Version:"
+  - HW Ver: Rev 5
+    - Pulls from ODU>`id` "Board Rev:"
 - Board Front: (Bottom Center)
   - Part Number 1: 2700989 Rev A
   - Part Number 2: 2762989
@@ -128,7 +136,9 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 #### ODU: 5
 - Display/Debug:
   - SW Ver: 
+
   - HW Ver: 
+
 - Board Front: (Bottom Center)
   - Part Number 1: 2700754 Rev A
   - Part Number 2: 2762754 Rev A
@@ -162,7 +172,9 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 #### ODU: 6
 - Display/Debug:
   - SW Ver: 1.12.64
-  - HW Ver: 
+    - Pulls from ODU>`header` "Software Version:"
+  - HW Ver: Rev 6
+    - Pulls from ODU>`id` "Board Rev:"
 - Board Front: (Bottom Center)
   - Part Number 1: 2700989 Rev A
   - Part Number 2: 2762989
@@ -188,8 +200,10 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 
 #### ODU: Layout
 - Display/Debug:
-  - SW Ver: 
-  - HW Ver: 
+  - SW Ver: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Pulls from ODU>`header` "Software Version:"
+  - HW Ver: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    - Pulls from ODU>`id` "Board Rev:"
 - Board Front: (Bottom Center)
   - Part Number 1: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
   - Part Number 2: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
