@@ -3,9 +3,9 @@
 ### [Software](Software)
 - [Versions](Versions)
 - [Commands](Commands)
-- [Firmware](Firmware)
-  - [IDU](IDU)
-  - [ODU](ODU)
+- [Boards](Boards)
+  - [IDU](Boards/IDU)
+  - [ODU](Boards/ODU)
 
 ### [Hardware](Hardware)
 - [Standard](Standard)
