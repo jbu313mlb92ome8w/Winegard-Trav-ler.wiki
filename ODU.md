@@ -161,7 +161,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 
 #### ODU: 6
 - Display/Debug:
-  - SW Ver: 
+  - SW Ver: 1.12.64
   - HW Ver: 
 - Board Front: (Bottom Center)
   - Part Number 1: 2700989 Rev A
