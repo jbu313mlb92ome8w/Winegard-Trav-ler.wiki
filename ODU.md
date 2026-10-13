@@ -214,12 +214,12 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Fabricator Version?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-  - Sticker:
+  - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 - Chips:
-  - PCPU: NXP MK64FN1M0VLQ12
-  - SCPU: NXP LPC2103F
-  - MEM: ALT 10M02SCU169I7G
-  - Radio: BCM BCM4515K0LEG
+  - PCPU: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - SCPU: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - MEM: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Radio: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 - ODU Metal PCB Cover Sticker:
   - Arrow: !!!!!!!~################
   - Large: !!!!!!!##########
