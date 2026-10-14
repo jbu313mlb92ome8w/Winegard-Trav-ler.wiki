@@ -1,4 +1,4 @@
-See [ODU](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/tree/main/ODU) for the ODU `.bin`s and related files broke down per ODU.<br>
+See [ODU Codebase](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/tree/main/ODU) for the ODU `.bin`s and related files broke down per ODU.<br>
 
 IDU and ODU numbers do not correspond to each other unless there is a `@` with the numbers.<br>
 
