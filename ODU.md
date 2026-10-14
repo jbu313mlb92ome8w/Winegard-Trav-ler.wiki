@@ -5,8 +5,9 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 ## Fun Facts:
 - ODUs have lots of variants compared to the IDUs.
 - The ODU Metal PCB Cover Sticker lists the satellite package. See [Satellite Dish Packages](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard#satellite-dish-hardware-package-models) for the list.
-- The it is no know what "Large Digit" represents but varies on the boards. Maybe a work shift number, but is not near the other manufacture info.
-- Some components are different between boards. This appears to link to the "Fabricator Version?" field. 
+- It is not known what "Manufacturer?" represents. The same two values, "MTL M" and "STM-5", are seen across multiple generations of boards, but also on the same generation.
+- It is not known what "Large Digit" represents but varies on the boards between 1 or 2. Maybe a work shift number, but is not near the other manufacture info.
+- Some components are different between boards.
 
 ## The Good Stuff
 #### ODU: @1
@@ -23,7 +24,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Large Digit: 2
     - Bottom Left of board.
 - Board Rear: (Top Left)
-  - Fabricator Version?: MTL M
+  - Manufacturer?: MTL M
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 51/16
   - Sticker: NA
@@ -54,7 +55,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Board Version: MAY 2017
   - Large Digit: 2
 - Board Front: (Bottom Right)
-  - Fabricator Version?: STM-5
+  - Manufacturer?: STM-5
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 08/21
   - Sticker: SWD#####
@@ -83,7 +84,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Board Version: MAY 2017
   - Large Digit: 2
 - Board Front: (Bottom Right)
-  - Fabricator Version?: MTL M
+  - Manufacturer?: MTL M
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 45/19
   - Sticker: SWD#####
@@ -112,7 +113,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Board Version: MAY 2017
   - Large Digit: 2
 - Board Front: (Bottom Right)
-  - Fabricator Version?: MTL M
+  - Manufacturer?: MTL M
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 18/18
   - Sticker: SWD#####
@@ -143,7 +144,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - Board Front: (Top Center)
   - Sticker: SWM#####
 - Board Rear: (Center Center)
-  - Fabricator Version?: MTL M
+  - Manufacturer?: MTL M
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 21/15
 - Chips:
@@ -177,7 +178,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Board Version: MAY 2017
   - Large Digit: 1
 - Board Front: (Bottom Right)
-  - Fabricator Version?: STM-5
+  - Manufacturer?: STM-5
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: 46/19
   - Sticker: SWD#####
@@ -206,7 +207,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Board Version: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
   - Large Digit: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 - Board Front: (Bottom Right)
-  - Fabricator Version?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  - Manufacturer?: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
   - UL PCB Flammability Rating: 94V-0
   - Week/Year of Manufacture: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
   - Sticker: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
