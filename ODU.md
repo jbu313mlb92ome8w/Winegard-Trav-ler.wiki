@@ -161,8 +161,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - Motor Hardware: SM-0022
 - Notes:
   - This board is fascinating. Completely different from the board versions of 2016 onwards.
-  - Next to the DEBUG port is another 6P6C portr labeled DCM. May be DC Motor control port as there is not a MOT TTL header like on later versions. 
-    - The MOT port on the later versions gives direct control to the Motor menu.
+  - Next to the DEBUG port is another 6P6C port labeled DCM. This port is the same RS-422 and baud as the DEBUG port. It proves direct and exclusive access to `dcmc` menu like the MOT TTL header on the other boards.
   - Several labeled JTAG ports.
 
 #### ODU: 6
