@@ -4,7 +4,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 
 ## Fun Facts:
 - ODUs have lots of variants compared to the IDUs.
-- The ODU Metal PCB Cover Sticker lists the satellite package. See (Satellite Dish Packages)[https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard#satellite-dish-hardware-package-models] for the list.
+- The ODU Metal PCB Cover Sticker lists the satellite package. See [Satellite Dish Packages](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard#satellite-dish-hardware-package-models) for the list.
 - The it is no know what "Large Digit" represents but varies on the boards. Maybe a work shift number, but is not near the other manufacture info.
 - Some components are different between boards. This appears to link to the "Fabricator Version?" field. 
 
