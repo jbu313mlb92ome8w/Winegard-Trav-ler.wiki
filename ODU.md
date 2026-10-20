@@ -131,10 +131,10 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 
 #### ODU: 5
 - Display/Debug:
-  - SW Ver: 
-
-  - HW Ver: 
-
+  - SW Ver: 1.10.018
+    - Pulls from TRK>`id` "App Version:"
+  - HW Ver: Rev 4
+    - Pulls from TRK>`id` "Board Rev:"
 - Board Front: (Bottom Center)
   - Part Number 1: 2700754 Rev A
   - Part Number 2: 2762754 Rev A
