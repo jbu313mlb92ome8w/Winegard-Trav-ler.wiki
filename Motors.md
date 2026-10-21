@@ -1,4 +1,64 @@
-## SK-1000 aka SM Motors
+## Direct Motor Control
+#### Method 1 Debug Port:
+ODU>`motorcon`<br>
+MCON>`run`<br>
+dcmc >`?`<br>
+#### Method 2 PCB Port:
+- Board revisions from 2016 on have a TTL/UART port next to the main processor labelled "MOT". Solder on header and connect with 57600 baud and you will be in the dcmc menu. There is no other menu access from this port.<br>
+- Board revisions prior to 2016 have a separate 6P6C connector next to the debug port. Connect to port with 57600 baud and you will be in the dcmc menu. There is no other menu access from this port.<br>
+
+The multiple `p` commands can be going at the same time. So `p 0 3300`, `p 1 0', and `p 2 180` controls all three motors at once. Stacking motors in the same command does not work `p 0 3300 1 0 2 180`.
+- First # is motor
+  - 0 = AZ
+  - 1 = EL
+  - 2 = SK
+- Second # is steps
+
+#### LG Degrees to Steps
+- AZ: 0 to 6600
+  - 0°: Stalls
+  - Stow/0.05°: 1
+  - Home/3°: 55
+  - D Min/5°: 91
+  - 45°: 825
+  - 90°: 1650
+  - 135°: 2475
+  - 180°: 3300
+  - 225°: 4125
+  - 270°: 4950
+  - 315°: 5775
+  - 360°: 6600
+  - 375°: 6875
+  - 390°: 7149
+  - 405°: 7425
+  - 420°: 7700
+  - 435°: 7974
+  - 450°: 8250
+    - Max° allowed in MOT> menu.
+  - D Max/454°: Rejected
+- EL:
+  - D Max/95°: Will not reach.
+  - Home/94.98°: 5488
+  - 90°: 5200
+  - 65°: 3755
+  - 60°: 3466
+  - 45°: 2600
+  - 30°: 1733
+  - 15°: 866
+  - D Min/12°: 693
+  - 0°: 0
+  - Stow/-58.51°: -3381
+  - MOT> prompt will not allow for -°, dcmc > does allow for -° in steps.
+- SK:
+  - D Min/-95°: -633
+  - -90°: -600
+  - -45°: -300
+  - Home/Stow/0°: 0
+  - 45°: 300
+  - 90°: 600
+  - D Max/95°: 633
+ 
+## SM Motors
 
 Motor Wires
 
