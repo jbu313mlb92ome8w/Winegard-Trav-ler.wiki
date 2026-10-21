@@ -47,8 +47,9 @@ The dcmc > allows for multiple `p` commands to be going at the same time. So `p 
   - 15°: 866
   - D Min/12°: 693
   - 0°: 0
+    - Min allowed in MOT> menu, will not allow for -°. dcmc > does allow for -° in steps, `p 1 -866`.
+  - -15°: -866
   - Stow/-58.51°: -3381
-  - MOT> prompt will not allow for -°, dcmc > does allow for -° in steps.
 - SK:
   - D Min/-95°: -633
   - -90°: -600
