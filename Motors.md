@@ -15,7 +15,7 @@ The multiple `p` commands can be going at the same time. So `p 0 3300`, `p 1 0',
 - Second # is steps
 
 #### LG Degrees to Steps
-- AZ: 0 to 6600
+- AZ:
   - 0°: Stalls
   - Stow/0.05°: 1
   - Home/3°: 55
