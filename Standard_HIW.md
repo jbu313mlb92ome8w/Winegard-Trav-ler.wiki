@@ -1,4 +1,6 @@
- - There’s a debug port on the ODU board that can be directly plugged into and controlled without the need for the IDU. I actually don’t see any less information from connecting to the ODU directly than from using the IDU to ODU. I think it all gets passed through and the only thing the IDU does is give the user a UI to control basic options and sends them to the ODU. Caveat, the IDU does print out ODU connection errors if it cannot be connected to.
+More or less this is a notes page. Some items may be listed elsewhere. 
+
+- There’s a debug port on the ODU board that can be directly plugged into and controlled without the need for the IDU. I actually don’t see any less information from connecting to the ODU directly than from using the IDU to ODU. I think it all gets passed through and the only thing the IDU does is give the user a UI to control basic options and sends them to the ODU. Caveat, the IDU does print out ODU connection errors if it cannot be connected to.
 <br>
 
 - When the ODU is “bricked” the IDU will power cycle the 48v to reboot the ODU three times before stopping. The IDU will need power cycled before voltage is applied again. Don't let this set you down the path of checking for power failures first. If you changed a setting and the ODU is no longer available, the first suspect is a bad setting. The IDU debug will report the power cycling and the screen will report an antenna failure.
@@ -29,9 +31,6 @@
   - Always check your voltage pins before hooking up a screen to prevent damage. All the screens I've found have had the same pin layout, but you never know.
   - I've only found RGB LCDs with headers that have a bottom left mounting header. They are usually dual headers, top and bottom left, but have 18 pins vs the standard 16.
   - A screen needs to be connected for the IDU to boot. I've tried a fully working screen, half working display (left half only), and a screen with a loose bezel/poor zebra strips connection. All of these have worked to get the IDU to boot.
-<br>
-
-- More advanced and probably not needed, there is a TTL header labelled "MOT" on the ODU that gives direct access to the motor control menu (dcmc). I haven’t play with it much. Maybe it will allow for motor control commands to override an existing executing one?
 <br>
 
 - The debug ports use RS422 from my understanding. I know testing has shown RS485 hardware chains work. The silkscreen on the back of the IDU and ODU have the pins labeled as RA, RB, TA, TB. From what I’ve gathered that’s RS422. When using a RS485 to USB adapter it would not work. Maybe the hardware chains using RS485 somehow gets the RS422 to work good enough. Using the RS485 chain could also be leading to missed/erroneous commands during operation.
