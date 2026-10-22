@@ -123,7 +123,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - Notes:
   - Likely opened previously as the only rear rubber feet are missing (the ones in the way of the screws).
 
-#### IDU: 6
+#### IDU: @6
 - Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
