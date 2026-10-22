@@ -188,7 +188,8 @@ Used [ODU/6](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/ODU#odu-
 "D" = Default NVS value.
 
 
-#### Motor Wires
+#### SM Motor Wires
+Haven't compared to LG motors yet.
 AZ:
 - Black: U33 / CHIP: 4564 (ICON) AC (ICON) .W66C
 - Brown:
