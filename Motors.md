@@ -8,8 +8,8 @@ ODU>`motorcon`<br>
 MCON>`run`<br>
 dcmc >`?`<br>
 #### Method 2 MOT/DCM Port:
-- Board revisions from 2016 onwards have a TTL/UART port next to the main processor labelled "MOT". Solder on header and connect with 57600 baud and you will be in the dcmc menu. There is no other menu access from this port.<br>
-- Board revisions prior to 2016 have a separate 6P6C connector next to the debug port labelled "DCM". Connect to port with 57600 baud and you will be in the dcmc menu. There is no other menu access from this port.<br>
+- Board revisions from 2016 onwards have a TTL/UART port next to the main processor labelled "MOT". Solder on header and connect with 57600 baud and you will be in the dcmc > menu. There is no other menu access from this port.<br>
+- Board revisions prior to 2016 have a separate 6P6C connector next to the debug port labelled "DCM". Connect to port with 57600 baud and you will be in the dcmc > menu. There is no other menu access from this port.<br>
 
 The dcmc > allows for multiple `p` commands to be going at the same time. So `p 0 3300`, `p 1 0`, and `p 2 180` controls all three motors at once. Stacking motors in the same command does not work `p 0 3300 1 0 2 180` or `p 0 3300 p 1 0 p 2 180`. A new `p` command for the same motor will supersede any ongoing `p` command being executed.
 - First # is motor
