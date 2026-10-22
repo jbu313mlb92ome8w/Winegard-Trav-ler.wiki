@@ -80,6 +80,7 @@ The dcmc > allows for multiple `p` commands to be going at the same time. So `p 
   - 0°: 0
     - Min allowed in MOT> menu, will not allow for -°. dcmc > does allow for -° in steps, `p 1 -866`.
   - -15°: -866
+    - Used `p` command to get step to degree.
   - Stow/-58.51°: -3381
 - SK Degrees to Steps:
   - D Min/-95°: -633
