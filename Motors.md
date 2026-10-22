@@ -15,6 +15,37 @@ The dcmc > allows for multiple `p` commands to be going at the same time. So `p 
 - Second # is steps
 
 #### LG Degrees to Steps
+- dcmc >`i` (example)
+  - Azimuth:
+    - actual velocity = 0
+    - commanded velocity = 0
+    - target position = 0
+    - steps/rev = 6600
+    - polarity = 1
+    - cmd = IDLE
+    - position = 0
+    - wrap pos = 0 command status = Cmd Complete
+    - pwm = 0
+  - Elevation:
+    - actual velocity = 0
+    - commanded velocity = 0
+    - target position = -866
+    - steps/rev = 20800
+    - polarity = -1
+    - cmd = IDLE
+    - position = -865
+    - command status = Cmd Complete
+    - pwm = 0
+  - Skew:
+    - actual velocity = 0
+    - commanded velocity = 0
+    - target position = 0
+    - steps/rev = 2400
+    - polarity = 1
+    - cmd = IDLE
+    - position = 0
+    - command status = Cmd Complete
+    - pwm = 0
 - AZ:
   - 0°: Stalls
   - Stow/0.05°: 1
