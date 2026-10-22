@@ -39,7 +39,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 - Notes: 
  - Weak and bad screen. Left is dim and right side has no output. Cleaning zebra strips did not resolve.
 
-#### IDU: 2
+#### IDU: @2
 - Display/Debug:
   - SW Ver: 3.00.02
   - HW Ver: 3
