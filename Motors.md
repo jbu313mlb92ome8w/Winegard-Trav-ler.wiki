@@ -58,7 +58,8 @@ The dcmc > allows for multiple `p` commands to be going at the same time. So `p 
   - 45°: 300
   - 90°: 600
   - D Max/95°: 633
- 
+D = Default NVS value.
+
 ## SM Motors
 
 Motor Wires
