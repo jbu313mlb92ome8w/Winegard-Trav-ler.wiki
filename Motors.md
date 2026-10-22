@@ -46,7 +46,7 @@ The dcmc > allows for multiple `p` commands to be going at the same time. So `p 
     - position = 0
     - command status = Cmd Complete
     - pwm = 0
-- AZ:
+- AZ Degrees to Steps:
   - 0°: Stalls
   - Stow/0.05°: 1
   - Home/3°: 55
@@ -67,7 +67,7 @@ The dcmc > allows for multiple `p` commands to be going at the same time. So `p 
   - 450°: 8250
     - Max° allowed in MOT> menu.
   - D Max/454°: Rejected
-- EL:
+- EL Degrees to Steps:
   - D Max/95°: Will not reach.
   - Home/94.98°: 5488
   - 90°: 5200
@@ -81,7 +81,7 @@ The dcmc > allows for multiple `p` commands to be going at the same time. So `p 
     - Min allowed in MOT> menu, will not allow for -°. dcmc > does allow for -° in steps, `p 1 -866`.
   - -15°: -866
   - Stow/-58.51°: -3381
-- SK:
+- SK Degrees to Steps:
   - D Min/-95°: -633
   - -90°: -600
   - -45°: -300
