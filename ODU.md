@@ -42,7 +42,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Any unknowns are from the `bl` with the `ld` commands were used. DO NOT DO THAT!
   - A hex of "deadbeef" was used somewhere in the version info. Probably a checksum.
 
-#### ODU: 2
+#### ODU: @2
 - Display/Debug:
   - SW Ver: 1.12.68
     - Pulls from ODU>`header` "Software Version:"
