@@ -164,7 +164,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
   - Next to the DEBUG port is another 6P6C port labeled DCM. This port is the same RS-422 and baud as the DEBUG port. It proves direct and exclusive access to `dcmc` menu like the MOT TTL header on the other boards.
   - Several labeled JTAG ports.
 
-#### ODU: 6
+#### ODU: @6
 - Display/Debug:
   - SW Ver: 1.12.64
     - Pulls from ODU>`header` "Software Version:"
