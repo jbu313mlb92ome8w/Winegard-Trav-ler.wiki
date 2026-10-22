@@ -189,7 +189,7 @@ Used [ODU/6](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/ODU#odu-
 
 
 #### SM Motor Wires
-Haven't compared to LG motors yet.
+Haven't compared to LG motors yet.<br>
 AZ:
 - Black: U33 / CHIP: 4564 (ICON) AC (ICON) .W66C
 - Brown:
