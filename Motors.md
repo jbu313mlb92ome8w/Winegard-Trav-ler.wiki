@@ -1,4 +1,8 @@
 ## Direct Motor Control
+
+#### Fun Facts
+SM EL motors have 10750 steps and LG EL motors have 20800 steps. This lines up with the information I have that the EL motors are different to handle different weight between satellite TV providers reflectors and LNBs.
+
 #### Method 1 Debug Port:
 ODU>`motorcon`<br>
 MCON>`run`<br>
