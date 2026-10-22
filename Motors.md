@@ -14,7 +14,7 @@ The dcmc > allows for multiple `p` commands to be going at the same time. So `p 
   - 2 = SK
 - Second # is steps
 
-#### LG Degrees to Steps
+#### LG Motors
 - dcmc >`i` (example)
   - Azimuth:
     - actual velocity = 0
@@ -92,10 +92,11 @@ The dcmc > allows for multiple `p` commands to be going at the same time. So `p 
 
 "D" = Default NVS value.
 
-## SM Motors
+#### SM Motors
 
-Motor Wires
 
+
+#### Motor Wires
 AZ:
 - Black: U33 / CHIP: 4564 (ICON) AC (ICON) .W66C
 - Brown:
