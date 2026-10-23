@@ -3,6 +3,8 @@
 
 ## Satellite Dish Packages:
 - SK-1000 (DN/BTV 1000)
+  - Reflector Size: 25.375" x 20.25"
+  - Full Length of LNB Arm: 22"
 - SK-3003 (DTV Triple)
 - SK-3005 (DTV Slimline 3x LNB)
 - SK-7003 (SD)
@@ -10,12 +12,15 @@
 - SK-7007 (SD)
   - Includes GPS. Per a forum post (didn't keep the link), used to restrict service area. 
 - SK-SWM3 (DTV Slimline 1x LNB)
+  - Reflector Size: 32.25" x 23.875"
+  - Full Length of LNB Arm: 22.375"
 <br>
 
 ## Hardware Versions:
 - LG-2112
   - Per a Windergard Installer, the LG has larger motors for the larger DirectTV and Shaw reflectors.
   - Can be converted to the smaller Dish network satellite package.
+  -  DTV Reflector Size: 
 - SM-0022
   - Per a Windergard Installer, the SM has smaller motors for the smaller Dish Network reflector.
   - Can NOT be converted to the other satellite packages as the smaller EL motor can not support the extra weight.
