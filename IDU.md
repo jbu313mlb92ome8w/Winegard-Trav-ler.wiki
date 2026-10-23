@@ -215,7 +215,7 @@ IDU and ODU numbers do not correspond to each other unless there is a `@` with t
 | Top Row | UNK | UNK | KNU | TDO | KNU | TCK | TMS | TDI | TRST | VCC |
 | Bottom Row | GND | GND | GND | GND | GND | GND | GND | GND | GND | VCC |
 - KNU = Known Not Used
--My wires
+- My wires
   - TR: BU YE WH GR WH RD
   - BR: BA
 
