@@ -10,4 +10,4 @@ Will list all known available commands. May have some hidden ones. No evidence y
    - `go` = start application
      - Just get out of the bootloader menu already via power reset. Don't look at this menu.
 - `mot`
-- `motorctrl`
+- `motorcon`
