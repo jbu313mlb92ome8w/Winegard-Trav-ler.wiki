@@ -15,7 +15,7 @@ Use the `g` command to move to desired degrees. Even if you don't want to move a
 - Second # is Elevation degrees
 - Third # is Skew degrees
 
-The `a` command does two things. One, if only `a` is run it will list all of the current degree values of the motors. Two, if `a` is run with values it adjusts the current read degree to a new value. This could be used, VERY carefully, to allow the turret to reach degrees that are blocked by the MOT>/NVS> settings. Reversing the `a` command, say +10 then back to -10 may not work. Homing will undo any `a` command changes. 
+The `a` command does two things. One, if only `a` is run it will list all of the current degree values of the motors. Two, if `a` is run with values it adjusts the current read degree to a new value. This could be used, VERY carefully, to allow the turret to reach degrees that are blocked by the MOT>/NVS> settings. Reversing the `a` command, say +10 then back to -10 may not work. Homing will undo any `a` command changes.<br> 
 `a 0 +10`
 - First # is motor
   - 0 = AZ
