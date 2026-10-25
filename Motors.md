@@ -3,7 +3,7 @@
 #### Fun Facts
 - Contrary to what all MOT>`?` commands say about the `g` input pattern being "az sk el", it is actually "az el sk".
 - Motor movements in MOT> are limited by the values in the NVS> menu, unlike the dcmc > menu (see below).
-- Elevation moves first on its own, followed by both the azimuth and skew moving at the same time. I believe this is actually a safety/hardware protection method. The elevation motor works the hardest having to move the most weight so all power is used for it to prevent overheating the drivers or having too much current go through the 20AWG ~30' power cord.
+- Elevation moves on its own, followed by both the azimuth and skew moving at the same time. Which happens first seems to vary. I believe the elevation moving separately is actually a safety/hardware protection method. The elevation motor works the hardest having to move the most weight so all power is used for it to prevent overheating the drivers or having too much current go through the 6 pin 20AWG ~30' connection cord.
 
 #### Method 1 Debug Port:
 ODU>`mot`<br>
