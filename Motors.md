@@ -2,7 +2,7 @@
 This is here because methods stopping Searching can affect the [Direct Motor Control](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Motors#direct-motor-control) menu.
 
 #### Fun Facts
-- The DVB> menu changes don't survive reboot so changing them to prevent Searching does not work.
+- The DVB> menu changes don't survive reboot so changing them to prevent Searching does not work. May potentially work if the Broadcom chip memory is written to, but the correct memory address(es) is not known.
 
 #### Method 1 - IDU Per Boot
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu.
