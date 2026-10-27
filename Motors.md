@@ -12,7 +12,7 @@ This is here because methods stopping Searching can affect the [Direct Motor Con
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu AFTER homing is complete.
 - Homing still runs.
 - These commands need to be put into the serial console as fast as possible during the boot sequence to beat the Search process from beginning. Although, they can be put into the console at anytime during the Search to stop it.
-- The IDU screen will complain about the search. Doesn't matter.
+- The IDU screen will complain about the search. Doesn't matter.<br>
 ODU>`ngsearch`<br>
 SearchNoGps>`s`<br>
 
@@ -20,7 +20,7 @@ SearchNoGps>`s`<br>
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu AFTER fake lock sequence is complete.
 - Will not Home or Search. Uses previous homing data to go to a safe location to simulate a satellite lock.
 - From boot, this setup takes around 60 seconds to complete.
-- If desired, Home can be run after fake lock.
+- If desired, Home can be run after fake lock.<br>
 ODU>'nvs`<br>
 NVS>`e 21 3`<br>
 NVS>`s`<br>
@@ -29,12 +29,11 @@ NVS>`reboot`<br>
 #### Method 4 - NVS Modification Demo Mode #2
 - Will generate random "??" and "SLK" serial output messages in dcmc > menu.
 - Will not Home or Search.
-- If desired, Home can be run.
+- If desired, Home can be run.<br>
 ODU>'nvs`<br>
 NVS>`e 80 TRUE`<br>
 NVS>`s`<br>
 NVS>`reboot`<br>
-<br>
 
 #### Method 3 and 4 Combined
 - Will generate random "??" and "SLK" serial output messages in dcmc > menu.
