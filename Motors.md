@@ -3,6 +3,7 @@ This is here because methods stopping Searching can affect the [Direct Motor Con
 
 #### Fun Facts
 - The DVB> menu changes don't survive reboot so changing them to prevent Searching does not work. May potentially work if the Broadcom chip memory is written to, but the correct memory address(es) is not known.
+- The initial Homing and Searching functionality appears to come from the IDU booting.
 
 #### Method 1 - IDU Every Boot
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu.
