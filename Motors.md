@@ -2,8 +2,7 @@
 This is here because methods stopping Searching can affect the [Direct Motor Control](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Motors#direct-motor-control) menu.
 
 #### Fun Facts
-- As far as I can tell, the random "??" and "SLK" serial output messages in the dcmc > menu are messages from the standard serial output leaking through. The dcmc > has its own serial control.
-- The random "??" and "SLK" serial messages will not allow commands in the dcmc> menu. Copy and paste will sometimes work.
+- The DVB> menu changes don't survive reboot so changing them to prevent Searching does not work.
 
 #### Method 1 - IDU Per Boot
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu.
@@ -79,6 +78,8 @@ This is the most capable option to control the motors.
 #### Fun Facts
 - SM EL motors have 10750 steps and LG EL motors have 20800 steps. This lines up with the information I have that the EL motors are different to handle different weight between satellite TV providers reflectors and LNBs.
 - If you put in a `p` command with more steps than the turret can reach, the turret will attempt to get to the step number until a stall event occurs. 
+- As far as I can tell, the random "??" and "SLK" serial output messages in the dcmc > menu are messages from the standard serial output leaking through. The dcmc > has its own serial control.
+- The random "??" and "SLK" serial messages will not allow commands in the dcmc> menu. Copy and paste will sometimes work.
 
 #### Method 1 Debug Port:
 ODU>`motorcon`<br>
