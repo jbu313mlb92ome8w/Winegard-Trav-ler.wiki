@@ -5,18 +5,19 @@ This is here because methods stopping Searching can affect the [Direct Motor Con
 - As far as I can tell, the random "??" and "SLK" serial output messages in the dcmc > menu are messages from the standard serial output leaking through. The dcmc > has its own serial control.
 
 #### Method 1 - IDU Per Boot
-- Will not generate random "??" and "SLK" serial output messages in dcmc > menu.
-- Hold "Enter" button on the IDU within approximately two seconds of the "POWER ON" message appearing on IDU display. No further interaction needed.
+- Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu.
+- Within approximately two seconds of the "POWER ON" message appearing, hold the "Enter" button on the IDU until "Enter User Menu?" prompt appears on the IDU display. No further interaction needed.
 
 #### Method 2 - ODU/Serial Per Boot
-- Will not generate random "??" and "SLK" serial output messages in dcmc > menu AFTER homing is complete.
+- Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu AFTER homing is complete.
+- Homing still runs.
 - These commands need to be put into the serial console as fast as possible during the boot sequence to beat the Search process from beginning. Although, they can be put into the console at anytime during the Search to stop it.
 - The IDU screen will complain about the search. Doesn't matter.
 ODU>`ngsearch`<br>
 SearchNoGps>`s`<br>
 
 #### Method 3 - NVS Modification Demo Mode #1
-- Will not generate random "??" and "SLK" serial output messages in dcmc > menu AFTER fake lock sequence is complete.
+- Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu AFTER fake lock sequence is complete.
 - Will not Home or Search. Uses previous homing data to go to a safe location to simulate a satellite lock.
 - From boot, this setup takes around 60 seconds to complete.
 - If desired, Home can be run after fake lock.
@@ -27,13 +28,17 @@ NVS>`reboot`<br>
 
 #### Method 4 - NVS Modification Demo Mode #2
 - Will generate random "??" and "SLK" serial output messages in dcmc > menu.
-- Will not Home or Search. Use NVS>`d` twice to see the Current, Saved, and Default values for "80) Demo Mode?"
+- Will not Home or Search.
+- If desired, Home can be run.
 ODU>'nvs`<br>
 NVS>`e 80 TRUE`<br>
 NVS>`s`<br>
 NVS>`reboot`<br>
 <br>
-Method 3 and 4 were not set together. The default for each was used when the other was set to the value above.
+
+#### Method 3 and 4 Combined
+- Will generate random "??" and "SLK" serial output messages in dcmc > menu.
+- Method 4 is used.
 
 ## Indirect Motor Control - Safe Method
 
