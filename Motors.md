@@ -31,7 +31,7 @@ SearchNoGps>`s`
 - Will not Home or Search. Uses previous homing data to go to a safe location to simulate a satellite lock.
 - This is the method I am going to use/investigate for dcmc > menu development.
 - From boot, this setup takes around 60 seconds to complete.
-- If desired, Home can be run manually after fake lock.<br>
+- If desired, Home can be run manually after fake lock.
 
 ODU>`nvs`<br>
 NVS>`e 21 3`<br>
