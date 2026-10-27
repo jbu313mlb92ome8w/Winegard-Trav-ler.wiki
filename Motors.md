@@ -3,6 +3,7 @@ This is here because methods stopping Searching can affect the [Direct Motor Con
 
 #### Fun Facts
 - As far as I can tell, the random "??" and "SLK" serial output messages in the dcmc > menu are messages from the standard serial output leaking through. The dcmc > has its own serial control.
+- The random "??" and "SLK" serial messages will not allow commands in the dcmc> menu. Copy and paste will sometimes work.
 
 #### Method 1 - IDU Per Boot
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu.
@@ -12,13 +13,14 @@ This is here because methods stopping Searching can affect the [Direct Motor Con
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu AFTER homing is complete.
 - Homing still runs.
 - These commands need to be put into the serial console as fast as possible during the boot sequence to beat the Search process from beginning. Although, they can be put into the console at anytime during the Search to stop it.
-- The IDU screen will complain about the search. Doesn't matter.<br>
+- The IDU screen will flash complaining about the search. Doesn't matter.<br>
 ODU>`ngsearch`<br>
 SearchNoGps>`s`<br>
 
 #### Method 3 - NVS Modification Demo Mode #1
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu AFTER fake lock sequence is complete.
 - Will not Home or Search. Uses previous homing data to go to a safe location to simulate a satellite lock.
+- This is the method I am going to use/investigate for dcmc > menu development.
 - From boot, this setup takes around 60 seconds to complete.
 - If desired, Home can be run after fake lock.<br>
 ODU>`nvs`<br>
@@ -28,7 +30,7 @@ NVS>`reboot`<br>
 
 #### Method 4 - NVS Modification Demo Mode #2
 - Will generate random "??" and "SLK" serial output messages in dcmc > menu.
-- Will not Home or Search.
+- Will not Home or Search. Turret does nothing until user input.
 - If desired, Home can be run.<br>
 ODU>`nvs`<br>
 NVS>`e 80 TRUE`<br>
@@ -68,6 +70,11 @@ The `a` command does two things. One, if only `a` is run it will list all of the
   - If the azimuth was 0°, the MOT> menu now sees the angle as 10°. 
 
 ## Direct Motor Control
+This is the most capable option to control the motors.
+- Allows any of the motors to be run at once at any time.
+- Allows for interrupted position commands.
+- NVS settings are not taken into account or need modified.
+- MOT>`g` commands lift if EL is below 5° before moving, even if EL is staying the same.
 
 #### Fun Facts
 - SM EL motors have 10750 steps and LG EL motors have 20800 steps. This lines up with the information I have that the EL motors are different to handle different weight between satellite TV providers reflectors and LNBs.
