@@ -6,7 +6,7 @@ This is here because methods stopping Searching can affect the [Direct Motor Con
 - The initial Homing and Searching functionality appears to come from the IDU booting.
 
 #### Method 1 - IDU Every Boot
-- Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu.
+- Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu.<br>
 Within approximately two seconds of the "POWER ON" message appearing, hold the "Enter" button on the IDU until "Enter User Menu?" prompt appears on the IDU display.<br>
 No further interaction needed.
 
