@@ -7,7 +7,8 @@ This is here because methods stopping Searching can affect the [Direct Motor Con
 
 #### Method 1 - IDU Every Boot
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu.
-- Within approximately two seconds of the "POWER ON" message appearing, hold the "Enter" button on the IDU until "Enter User Menu?" prompt appears on the IDU display. No further interaction needed.
+Within approximately two seconds of the "POWER ON" message appearing, hold the "Enter" button on the IDU until "Enter User Menu?" prompt appears on the IDU display.<br>
+No further interaction needed.
 
 #### Method 2 - ODU/Serial Every IDU Boot #1 KISS
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu.
