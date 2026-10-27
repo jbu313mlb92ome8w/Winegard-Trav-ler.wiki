@@ -4,7 +4,7 @@ This is here because methods stopping Searching can affect the [Direct Motor Con
 #### Fun Facts
 - The DVB> menu changes don't survive reboot so changing them to prevent Searching does not work. May potentially work if the Broadcom chip memory is written to, but the correct memory address(es) is not known.
 
-#### Method 1 - IDU Per Boot
+#### Method 1 - IDU Every Boot
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu.
 - Within approximately two seconds of the "POWER ON" message appearing, hold the "Enter" button on the IDU until "Enter User Menu?" prompt appears on the IDU display. No further interaction needed.
 
@@ -15,7 +15,7 @@ This is here because methods stopping Searching can affect the [Direct Motor Con
 - The IDU screen may flash complaining about something. Doesn't matter.<br>
 ODU>`reboot`
 
-#### Method 3 - ODU/Serial Every IDU Boot #2
+#### Method 3 - ODU/Serial Every IDU Boot #2 Homing
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu AFTER homing is complete.
 - Homing still runs.
 - These commands need to be put into the serial console as fast as possible during the boot sequence to beat the Search process from beginning. Although, they can be put into the console at anytime during the Search to stop it.
