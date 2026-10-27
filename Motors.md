@@ -20,7 +20,8 @@ SearchNoGps>`s`<br>
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu AFTER fake lock sequence is complete.
 - Will not Home or Search. Uses previous homing data to go to a safe location to simulate a satellite lock.
 - From boot, this setup takes around 60 seconds to complete.
-- If desired, Home can be run after fake lock.<br>
+- If desired, Home can be run after fake lock.
+<br>
 ODU>'nvs`<br>
 NVS>`e 21 3`<br>
 NVS>`s`<br>
