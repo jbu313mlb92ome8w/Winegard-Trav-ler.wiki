@@ -21,7 +21,7 @@ SearchNoGps>`s`<br>
 - Will not Home or Search. Uses previous homing data to go to a safe location to simulate a satellite lock.
 - From boot, this setup takes around 60 seconds to complete.
 - If desired, Home can be run after fake lock.<br>
-ODU>'nvs`<br>
+ODU>`nvs`<br>
 NVS>`e 21 3`<br>
 NVS>`s`<br>
 NVS>`reboot`<br>
@@ -30,7 +30,7 @@ NVS>`reboot`<br>
 - Will generate random "??" and "SLK" serial output messages in dcmc > menu.
 - Will not Home or Search.
 - If desired, Home can be run.<br>
-ODU>'nvs`<br>
+ODU>`nvs`<br>
 NVS>`e 80 TRUE`<br>
 NVS>`s`<br>
 NVS>`reboot`<br>
