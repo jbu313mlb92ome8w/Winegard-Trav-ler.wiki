@@ -1,0 +1,5 @@
+- All of the wire connectors (except the debug) are “Micro-Fit 3.0mm Pitch”.
+- All hardware is SAE, not metric.
+- The debug ports use RS422. I know testing has shown RS485 hardware chains work. The silkscreen on the back of the IDU and ODU have the pins labeled as RA, RB, TA, TB. When using a RS485 to USB adapter it would not work. Maybe the hardware chains using RS485 somehow gets the RS422 to work good enough. Using the RS485 chain could also be leading to missed/erroneous commands during operation.
+- The debug and six pin connector both use RS422. The only difference is the positive power. The debug +power wire is connected to the 5v rail. The six pin connector uses 48v.
+  - ODU "chips" can be manually powered by powering the 5v rail directly on the board. This is also the easiest way to provide 5v power to the board.
