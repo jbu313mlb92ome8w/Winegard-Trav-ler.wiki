@@ -1,4 +1,4 @@
-There are multiple versions of the App Software for the ODU. The current known big difference between the versions are v1.10 and v1.12. 
+There are multiple versions of the App firmware for the ODU. The current known big difference between the versions are v1.10 and v1.12. 
 - v1.10
   - For the OKI L67Q5003A-NNN MCU.
   - Main prompt is TRK>.
