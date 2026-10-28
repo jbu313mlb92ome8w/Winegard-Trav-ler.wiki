@@ -3,7 +3,6 @@
 ### Software
 - [Commands](Commands)
 - Boards
-  - [IDU](IDU)
   - [ODU](ODU)
 
 ### Hardware
