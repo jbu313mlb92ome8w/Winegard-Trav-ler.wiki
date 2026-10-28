@@ -23,11 +23,11 @@
     - [Steps](Standard--Hardware-Reference--Motors--Steps)
     - [Wiring](Standard--Hardware-Reference--Motors--Wiring)
     - [Troubleshooting](Standard--Hardware-Reference--Motors--Troubleshooting)
-- [IDU](Standard--IDU)
+- IDU
   - [Hardware](Standard--IDU--Hardware)
   - [Software](Standard--IDU--Software)
   - [Known](Standard--IDU--Known)
-- [ODU](Standard--ODU)
+- ODU
   - [Hardware](Standard--ODU--Hardware)
   - [Software](Standard--ODU--Software)
     - [Console Commands: v1](Standard--ODU--Software--Console-Commands-v1)
