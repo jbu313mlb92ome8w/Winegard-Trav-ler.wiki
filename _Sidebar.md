@@ -21,6 +21,7 @@
 ### Standard Trav'ler
 - [How It Works](Standard--How-It-Works)
 - [Hardware Reference](Standard--Hardware-Reference)
+  - [Motors](Standard--Hardware-Reference--Motors)
 - [IDU Software](Standard--IDU-Software)
 - [ODU Software](Standard--ODU-Software)
 - [Revisions: v1](Standard--ODU-Revisions-v1)
