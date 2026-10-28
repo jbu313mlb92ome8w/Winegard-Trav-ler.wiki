@@ -19,6 +19,7 @@
 - IDU
   - [Hardware](Standard--IDU--Hardware)
     - [Components](Standard--IDU--Hardware--Components)
+    - [JTAG](Standard--IDU--Hardware--JTAG)
   - [Software](Standard--IDU--Software)
   - [Known](Standard--IDU--Known)
 - ODU
