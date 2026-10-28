@@ -1,0 +1,26 @@
+Haven't compared to LG motors yet.<br>
+
+#### SM Motor Wires
+AZ:
+- Black: U33 / CHIP: 4564 (ICON) AC (ICON) .W66C
+- Brown:
+- Red: TP92/93/100 & GND (ALL CONNECTED TO EACH OTHER)
+- Orange:
+- Yellow: TP46 & U19 (ALL CONNECTED TO EACH OTHER)
+- Green: U35 / CHIP: 4564 (ICON) AC (ICON) .W66C
+
+EL:
+- Black: TP88 & U34 / CHIP: 4564 (ICON) AC (ICON) .W66C
+- Brown: TP91 & 
+- Red: TP92/93/100 & GND (ALL CONNECTED TO EACH OTHER)
+- Orange: 
+- Yellow: TP46 & U19 (ALL CONNECTED TO EACH OTHER)
+- Green: U36 / CHIP: 4564 (ICON) AC (ICON) .W66C
+
+SK:
+- Black: U38 / CHIP: 4564 (ICON) AC (ICON) .W66C
+- Brown:
+- Red: TP92/93/100 & GND (ALL CONNECTED TO EACH OTHER)
+- Orange:
+- Yellow: TP46 & U19 (ALL CONNECTED TO EACH OTHER)
+- Green: U37 / CHIP: 4564 (ICON) AC (ICON) .W66C
