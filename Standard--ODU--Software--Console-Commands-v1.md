@@ -34,6 +34,7 @@ HAL v2.05.003<br>
  stow      Stow Menu<br>
  timer     Timer Menu<br>
  wd        Watchdog Menu<br>
+<br>
 TRK>`d?`<br>
 Help<br>
  bench             Simple benchmark<br>
@@ -56,6 +57,7 @@ Help<br>
  q                 Exit<br>
  reboot            Reboot<br>
  ser               Serial menu<br>
+<br>
 TRK>`id`<br>
 System ID:   SAM<br>
 Board ID:    Tracker<br>
