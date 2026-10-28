@@ -1,5 +1,11 @@
-## Disabling Search
-This is here because methods stopping Searching can affect the [Direct Motor Control](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Motors#direct-motor-control) menu. Direct Motor Control is the most capable option for motor control. 
+This is here because methods stopping Searching can affect the [Direct Motor Control](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Motors#direct-motor-control) menu. Direct Motor Control is the most capable option for motor control.
+
+## Manual Homing
+Homing can be run at any time.<br>
+ODU>`home`
+HOME>`h`
+
+## Disabling Auto Home and Search
 
 #### Fun Facts
 - The DVB> menu changes don't survive reboot so changing them to prevent Searching does not work. May potentially work if the Broadcom chip memory is written to, but the correct memory address(es) is not known.
@@ -53,3 +59,9 @@ NVS>`reboot`
 #### Method 4 and 5 Combined
 - Will generate random "??" and "SLK" serial output messages in dcmc > menu.
 - Method 5 is used.
+
+#### Method 6 - Ditch the IDU
+The IDU is not mandatory for ODU operation. The ODU will not auto Home or Search if an IDU is not connected. 
+- There’s a debug port on the ODU board that can be directly plugged into and controlled without the need for the IDU. 
+- When plugging in a 48v into the ODU you get a "snap". That is a burst of current hitting the components, specifically charging the capacitors. That is not good for them. Not instantly breaking, but does cause them to wear quicker. An inrush current limiter (ICL) would  preferably be used to prevent the sudden surge. I am looking for a 48v compatible ICL, but have not found one yet. 
+  - To feed 48v power directly to the ODU I have made a pigtail using the “Micro-Fit 3.0mm Pitch” connection with a barrel plug for the power wires, green and yellow. In this configuration the data wires are not needed as the purpose is to use the debug port on the ODU. No two RS422 connections can be made at the same time and have them both work. Check your colors and the voltage on the ODU connector before making such a pigtail. That is why I am not listing the power specifics of my power wires.
