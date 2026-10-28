@@ -1,6 +1,6 @@
 See [ODU Codebase](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/tree/main/ODU) for the ODU `.bin`s and related files broke down per ODU.<br>
 
-IDU and ODU numbers do not correspond to each other unless there is a `@` with the numbers.<br>
+Known IDU and ODU numbers do not correspond to each other unless there is a `@` with the numbers.<br>
 
 ## Fun Facts:
 - ODUs have lots of variants compared to the IDUs.
