@@ -2,7 +2,7 @@
 
 ### Software
 - [Commands](Commands)
-- [Boards](Boards)
+- Boards
   - [IDU](IDU)
   - [ODU](ODU)
 
