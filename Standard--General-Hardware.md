@@ -1,2 +1,0 @@
-- All of the wire connectors (except the debug) are “Micro-Fit 3.0mm Pitch”.
-- All hardware is SAE, not metric.
