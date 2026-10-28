@@ -1,4 +1,5 @@
-More or less this is a notes page. Some items may be listed elsewhere. 
+More or less this is a notes page. Some items may be listed elsewhere.<br>
+Page is being phased out as wiki develops.
 
 - There’s a debug port on the ODU board that can be directly plugged into and controlled without the need for the IDU. I actually don’t see any less information from connecting to the ODU directly than from using the IDU to ODU. I think it all gets passed through and the only thing the IDU does is give the user a UI to control basic options and sends them to the ODU. Caveat, the IDU does print out ODU connection errors if it cannot be connected to.
 <br>
