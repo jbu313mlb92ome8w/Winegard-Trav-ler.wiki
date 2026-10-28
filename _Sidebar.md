@@ -1,7 +1,6 @@
 ### [Home](Home)
 
 ### Software
-- [Versions](Versions)
 - [Commands](Commands)
 - [Boards](Boards)
   - [IDU](IDU)
