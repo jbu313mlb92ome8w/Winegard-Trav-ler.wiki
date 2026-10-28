@@ -16,7 +16,11 @@ Known IDU and ODU numbers do not correspond to each other unless there is a `@` 
     - C316, D300
       - Further investigation needed for full component list. 
 - It is not known what "Large Digit" represents but varies on the boards. Maybe a work shift number, but is not near the other manufacture info.
-
+- A standard 16x2 (1602) LCD can mount to a unmounted (out of the case) IDU. The reason the IDU has to be unmounted is that the OEM IDU LCD needs the header at the bottom left, when looking at the screen side. The run of the mill LCDs have the header at top left. That means a standard LCD will be hanging below the top of the IDU when mounted.
+  - The OEM LCD has dual headers, top and bottom left with 16 pins each. Only the bottom left is populated, but all the pins show continuity to its corresponding top header pin.
+  - Always check your voltage pins before hooking up a screen to prevent damage. All the screens I've found have had the same pin layout, but you never know.
+  - I've only found RGB LCDs with headers that have a bottom left mounting header. They are usually dual headers, top and bottom left, but have 18 pins vs the standard 16.
+  - A screen needs to be connected for the IDU to boot. I've tried a fully working screen, half working display (left half only), and a screen with a loose bezel/poor zebra strips connection. All of these have worked to get the IDU to boot.
 
 ## JTAG: (As I connect/use, see [JTAG Header](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard_CHIPS#p400-header-aka-a-jtag-header) for full pinout)<br>
 | Column | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
