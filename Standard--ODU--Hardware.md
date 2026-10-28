@@ -1,0 +1,45 @@
+## Fun Facts
+- If you strip off all of the satellite hardware (reflector, LNB arm, skew mounting hardware) both the SM and LG have the same four hole skew motor plate pattern and use the same threads of bolts. Could be useful for making a universal antenna mount bracket.
+
+## Satellite Dish Packages:
+- SK-1000 (DN/BTV 1000)
+  - Reflector Size: 25.375" x 20.25"
+  - Full Length of LNB Arm: 22"
+- SK-3003 (DTV Triple)
+- SK-3005 (DTV Slimline 3x LNB)
+- SK-7003 (SD)
+  - Includes GPS. Per a forum post (didn't keep the link), used to restrict service area.
+- SK-7007 (SD)
+  - Includes GPS. Per a forum post (didn't keep the link), used to restrict service area. 
+- SK-SWM3 (DTV Slimline 1x LNB)
+  - Reflector Size: 32.25" x 23.875"
+  - Full Length of LNB Arm: 22.375"
+<br>
+
+## Hardware Versions:
+- LG-2112
+  - Per a Windergard Installer, the LG has larger motors for the larger DirectTV and Shaw reflectors.
+  - Can be converted to the smaller Dish network satellite package.
+- SM-0022
+  - Per a Windergard Installer, the SM has smaller motors for the smaller Dish Network reflector.
+  - Can NOT be converted to the other satellite packages as the smaller EL motor can not support the extra weight.
+- Also, the four digits are the password to the "Select Antenna" menu. Probably shouldn't change between LG and SM since there are motor differences between the two units. However, it is useful if changing your satellite provider, as that is where this option lives. 
+  - So 2112 for the LG antenna selection menu.
+  - So 0022 for the SM antenna selection menu.
+
+Under the LG or SM menu you can select your provider and what I presume is the LNB type.
+<br>
+
+Official Help:<br>
+https://help.winegard.com/portal/en/kb/mobile-tv-products/mobile-satellite-antennas/trav-ler
+<br>
+
+Sources:<br>
+https://www.youtube.com/watch?v=1y_WggaG2cw
+- How I made the connection with the LG ans SM codes.
+
+https://rvsatellite.com/support/winegard/<br>
+https://www.rvsatellite.com/Manuals/Winegard/SK-1000.pdf<br>
+https://rvsatellite.com/wp-content/uploads/2021/10/2452238-Travler-SK-1000-Hyrbid-Rev9-7-20_web.pdf<br>
+https://www.rvsatellite.com/Manuals/Winegard/2452126_travler.pdf<br>
+https://www.rvsatellite.com/Manuals/Winegard/2452133_travler_3005.pdf
