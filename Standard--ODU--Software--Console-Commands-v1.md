@@ -1,57 +1,83 @@
-TRK>`?`
-HAL v2.05.003
- PA        Point Angle Menu
- peak      Peak Menu
- adc       A/D Menu
- att       Attitude Menu
- d?        Default commands help
- dc        DC Motor Menu
- dip      Dip Switch Menu
- dump      Dump Trace Buffer
-   dvb                          DVB Menu
- echo      Echo
- ee        EEPROM Menu
- elev       Elevation Table
- f         Flash Menu
- gpio      GPIO Menu
- gps       Gps Menu
- home      Home Menu
- i2c       I2C Menu
- id        ID
- math32  Math32 Menu
- motor     Motor Menu
- ngsearch  No Gps Search Menu
- nvs       NVS Menu
- os        OS Menu
- pwm       PWM Menu
- regs      Dump registers
- rtc       RTC Menu
- ser       Serial Menu
- signal    Signal Strength Menu
- slk       Slk Menu
- spi       SPI Menu
- stow      Stow Menu
- timer     Timer Menu
- wd        Watchdog Menu
-TRK>`d?`
-Help
- bench             Simple benchmark
- bl                Reboot to bootloader
- ch_all            Enable cache for RAM and ROM
- ch_off            Disable cache
- ch_ram            Enable cache for RAM
- ch_rom            Enable cache for ROM
- d <reg>           Dump register
- db [addr [lines]] Dump memory (bytes)
- dd [addr [lines]] Dump memory (dwords)
- dw [addr [lines]] Dump memory (words)
- e <reg>           Edit register
- eb <addr>         Edit memory (bytes)
- echo              Echo
- ed <addr>         Edit memory (dwords)
- ew <addr>         Edit memory (words)
- m <reg>           Monitor register
- mb <reg>          Monitor register bits
- q                 Exit
- reboot            Reboot
- ser               Serial menu
+#### v1.10.018
+TRK>`?`<br>
+HAL v2.05.003<br>
+ PA        Point Angle Menu<br>
+ peak      Peak Menu<br>
+ adc       A/D Menu<br>
+ att       Attitude Menu<br>
+ d?        Default commands help<br>
+ dc        DC Motor Menu<br>
+ dip      Dip Switch Menu<br>
+ dump      Dump Trace Buffer<br>
+   dvb                          DVB Menu<br>
+ echo      Echo<br>
+ ee        EEPROM Menu<br>
+ elev       Elevation Table<br>
+ f         Flash Menu<br>
+ gpio      GPIO Menu<br>
+ gps       Gps Menu<br>
+ home      Home Menu<br>
+ i2c       I2C Menu<br>
+ id        ID<br>
+ math32  Math32 Menu<br>
+ motor     Motor Menu<br>
+ ngsearch  No Gps Search Menu<br>
+ nvs       NVS Menu<br>
+ os        OS Menu<br>
+ pwm       PWM Menu<br>
+ regs      Dump registers<br>
+ rtc       RTC Menu<br>
+ ser       Serial Menu<br>
+ signal    Signal Strength Menu<br>
+ slk       Slk Menu<br>
+ spi       SPI Menu<br>
+ stow      Stow Menu<br>
+ timer     Timer Menu<br>
+ wd        Watchdog Menu<br>
+TRK>`d?`<br>
+Help<br>
+ bench             Simple benchmark<br>
+ bl                Reboot to bootloader<br>
+ ch_all            Enable cache for RAM and ROM<br>
+ ch_off            Disable cache<br>
+ ch_ram            Enable cache for RAM<br>
+ ch_rom            Enable cache for ROM<br>
+ d <reg>           Dump register<br>
+ db [addr [lines]] Dump memory (bytes)<br>
+ dd [addr [lines]] Dump memory (dwords)<br>
+ dw [addr [lines]] Dump memory (words)<br>
+ e <reg>           Edit register<br>
+ eb <addr>         Edit memory (bytes)<br>
+ echo              Echo<br>
+ ed <addr>         Edit memory (dwords)<br>
+ ew <addr>         Edit memory (words)<br>
+ m <reg>           Monitor register<br>
+ mb <reg>          Monitor register bits<br>
+ q                 Exit<br>
+ reboot            Reboot<br>
+ ser               Serial menu<br>
+TRK>`id`<br>
+System ID:   SAM<br>
+Board ID:    Tracker<br>
+Board Rev:   4<br>
+CPU:         67Q5003<br>
+CCLK:        29480000<br>
+HCLK:        58960000<br>
+HAL Version: 2.05.003<br>
+EOS Version: 1.00.064<br>
+App Version: 1.10.018<br>
+Module Mode: App<br>
+<br>
+Memory Map<br>
+-------------------------<br>
+Flash Base Address:  C8000000<br>
+Flash Size:             80000<br>
+Flash ID:            OKI 512K<br>
+Bootloader Address:  C8000000<br>
+Bootloader Size:        10000<br>
+Application Address: C8010000<br>
+Application Size:       67400<br>
+NVV Address:         C8070000<br>
+NVV Size:                8000<br>
+NVS Address:         C8078000<br>
+NVS Size:                1000<br>
