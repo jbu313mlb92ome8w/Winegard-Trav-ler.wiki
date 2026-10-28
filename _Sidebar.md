@@ -1,8 +1,5 @@
 ### [Home](Home)
 
-### Identification
-- [Which Unit Do I Have?](_identify)
-
 ### Standard Trav'ler
 - [How It Works](Standard--How-It-Works)
 - [General](Standard--General)
