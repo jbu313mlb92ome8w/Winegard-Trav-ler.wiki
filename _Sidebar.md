@@ -9,7 +9,6 @@
 ### Hardware
 - [Standard](Standard)
   - [Motors](Motors)
-  - [How It Works](Standard_HIW)
 
 ### Identification
 - [Which Unit Do I Have?](_identify)
