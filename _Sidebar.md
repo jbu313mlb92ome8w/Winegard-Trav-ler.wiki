@@ -12,8 +12,6 @@
   - [Chips](Standard_CHIPS)
   - [Motors](Motors)
   - [How It Works](Standard_HIW)
-- [Pro](Pro)
-  - [How It Works](Pro_HIW)
 
 ### Identification
 - [Which Unit Do I Have?](_identify)
