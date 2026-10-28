@@ -1,0 +1,190 @@
+#### IDU: @1
+- Display/Debug:
+  - SW Ver: 3.00.02
+  - HW Ver: 3
+- Board Front: (Bottom Center)
+  - Part Number 1: 2700889_R2
+  - Part Number 2: 2764889_R2
+  - Board Version: APR 2014
+  - Large Digit: 2
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: MTL M
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: 52/16
+  - Sticker: 2768889##########
+- OpenOCD Over Telnet:
+  - `dump_image !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
+    - `dumped !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
+  - Checksum: ``
+- Notes: 
+ - Weak and bad screen. Left is dim and right side has no output. Cleaning zebra strips did not resolve.
+
+#### IDU: @2
+- Display/Debug:
+  - SW Ver: 3.00.02
+  - HW Ver: 3
+- Board Front: (Bottom Center)
+  - Part Number 1: 2700889_R2
+  - Part Number 2: 2764889_R2
+  - Board Version: APR 2014
+  - Large Digit: 2
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: STM-5
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: 46/20
+  - Sticker: 2768889##########
+- OpenOCD Over Telnet:
+  - `dump_image idu_2_v3.00.02_oe.bin 0x0 0x20000`
+    - `dumped 131072 bytes in 2.811000s (45.535 KiB/s)`
+  - Checksum: ``
+- Notes:
+  - NA
+
+#### IDU: 3
+- Display/Debug:
+  - SW Ver: 3.00.02
+  - HW Ver: 3
+- Board Front: (Bottom Center)
+  - Part Number 1: 2700889_R2
+  - Part Number 2: 2764889_R2
+  - Board Version: APR 2014
+  - Large Digit: 2
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: MTL M
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: 12/18
+  - Sticker: 2768889##########
+- OpenOCD Over Telnet:
+  - `dump_image idu_3_v3.00.02_oe.bin 0x0 0x20000`
+    - `dumped 131072 bytes in 2.819000s (45.406 KiB/s)`
+  - Checksum: ``
+- Notes:
+  - Brand New/Never Used?
+
+#### IDU: 4
+- Display/Debug:
+  - SW Ver: 3.00.02
+  - HW Ver: 3
+- Board Front: (Bottom Center)
+  - Part Number 1: 2700889_R2
+  - Part Number 2: 2764889_R2
+  - Board Version: APR 2014
+  - Large Digit: 1
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: STM-5
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: 06/21
+  - Sticker: 2768889#########
+- OpenOCD Over Telnet: 
+  - `dump_image idu_4_v3.00.02_oe.bin 0x0 0x20000`
+    - `dumped 131072 bytes in 2.783000s (45.994 KiB/s)`
+  - Checksum: ``
+- Notes:
+  - Mechanical removal of adhesive.
+
+#### IDU: 5
+- Display/Debug:
+  - SW Ver: 3.00.02
+  - HW Ver: 3
+- Board Front: (Bottom Center)
+  - Part Number 1: 2700889_R2
+  - Part Number 2: 2764889_R2
+  - Board Version: APR 2014
+  - Large Digit : 2
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: STM-5
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: 18/20
+  - Sticker: 2768889#########
+- OpenOCD Over Telnet:
+  - `dump_image idu_5_v3.00.02_oe.bin 0x0 0x20000`
+    - `dumped 131072 bytes in 2.803000s (45.665 KiB/s)`
+  - Checksum: ``
+- Notes:
+  - Likely opened previously as the only rear rubber feet are missing (the ones in the way of the screws).
+
+#### IDU: @6
+- Display/Debug:
+  - SW Ver: 3.00.02
+  - HW Ver: 3
+- Board Front: (Bottom Center)
+  - Part Number 1: 2700889_R2
+  - Part Number 2: 2764889_R2
+  - Board Version: APR 2014
+  - Large Digit: 2
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: STM-5
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: 28/20
+  - Sticker: 2768889#########
+- OpenOCD Over Telnet:
+  - `dump_image idu_6_v3.00.02_oe.bin 0x0 0x20000`
+    - `dumped 131072 bytes in 2.811000s (45.535 KiB/s)`
+  - Checksum: ``
+- Notes:
+  - Weakening screen. Right side is starting to washout with white. Still very readable though.
+  - Scree is stuck to screen cushioning on the top of the enclosure. 
+
+#### IDU: 7
+- Display/Debug:
+  - SW Ver: 1.00.38
+  - HW Ver: 3
+- Board Front: (Bottom Center)
+  - Part Number 1: 2700889_R2
+  - Part Number 2: 2764889_R2
+  - Board Version: APR 2014
+  - Large Digit: 2
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: MTL M
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: 51/14
+  - Sticker: 2768889#########
+- OpenOCD Over Telnet:
+  - `dump_image idu_7_v1.00.38_oe.bin 0x0 0x20000`
+    - `dumped 131072 bytes in 2.796000s (45.780 KiB/s)`
+  - Checksum: ``
+- Notes:
+  - NA
+
+#### IDU: 8
+- Display/Debug:
+  - SW Ver: 1.00.38
+  - HW Ver: 3
+- Board Front: (Bottom Center)
+  - Part Number 1: 2700889_R2
+  - Part Number 2: 2764889_R2
+  - Board Version: APR 2014
+  - Large Digit: 1
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: MTL M
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: 38/14
+  - Sticker: 2768889#########
+- OpenOCD Over Telnet:Sticker
+  - `dump_image idu_8_v1.00.38_oe.bin 0x0 0x20000`
+    - `dumped 131072 bytes in 2.795000s (45.796 KiB/s)`
+  - Checksum: ``
+- Notes:
+  - Mechanical removal of adhesive.
+  - Appears to be a different fuse holder from the others. The Fuse holder legs closest to the edge of the PCB are missing; everything still functions.
+
+#### IDU: Layout
+- Display/Debug:
+  - SW Ver: 
+  - HW Ver: 3
+- Board Front: (Bottom Center)
+  - Part Number 1: 
+  - Part Number 2: 
+  - Board Version: 
+  - Large Digit: 
+- Board Rear: (Bottom Left)
+  - Fabricator Version?: 
+  - UL PCB Flammability Rating: 94V-0
+  - Week/Year of Manufacture: 
+  - Sticker: 2768889#########
+- OpenOCD Over Telnet:
+  - `dump_image`
+    - `dumped`
+  - Checksum: ``
+- Notes:
+  - ""
