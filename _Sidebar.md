@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-### [Software](Software)
+### [Software]
 - [Versions](Versions)
 - [Commands](Commands)
 - [Boards](Boards)
