@@ -2,8 +2,6 @@
 
 ### Software
 - [Commands](Commands)
-- Boards
-  - [ODU](ODU)
 
 ### Hardware
 - [Standard](Standard)
