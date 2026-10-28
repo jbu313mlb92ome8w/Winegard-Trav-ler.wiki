@@ -24,7 +24,7 @@
     - [Console Commands: v3](Standard--ODU--Software--Console-Commands-v3)
   - [Known](Standard--ODU--Known)
 - Procedures
-  - [Firmware](Procedures--Firmware)
+  - [ODU Firmware](Procedures--ODU-Firmware)
   - [Motor Calibration](Procedures--Motor-Calibration)
 
 ### Pro Trav'ler
