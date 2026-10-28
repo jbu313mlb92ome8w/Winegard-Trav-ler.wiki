@@ -16,13 +16,13 @@
 ### Standard Trav'ler
 - [How It Works](Standard--How-It-Works)
 
-- IDU
+- [IDU](Standard--IDU)
   - [Hardware](Standard--IDU--Hardware)
     - [Components](Standard--IDU--Hardware--Components)
     - [JTAG](Standard--IDU--Hardware--JTAG)
   - [Software](Standard--IDU--Software)
   - [Known](Standard--IDU--Known)
-- ODU
+- [ODU](Standard--ODU)
   - [Hardware](Standard--ODU--Hardware)
     - [Components](Standard--ODU--Hardware--Components)
     - [Search](Standard--ODU--Hardware--Search)
