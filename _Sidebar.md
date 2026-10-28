@@ -1,8 +1,5 @@
 ### [Home](Home)
 
-### Software
-- [Commands](Commands)
-
 ### Hardware
 - [Standard](Standard)
   - [Motors](Motors)
