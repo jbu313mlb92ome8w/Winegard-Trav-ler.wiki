@@ -5,7 +5,7 @@
 
 ### Standard Trav'ler
 - [How It Works](Standard--How-It-Works)
-- [General Hardware](Standard--General-Hardware)
+- [General](Standard--General)
 
 - [IDU](Standard--IDU)
   - [Hardware](Standard--IDU--Hardware)
