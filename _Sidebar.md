@@ -17,18 +17,20 @@
 
 ### Standard Trav'ler
 - [How It Works](Standard--How-It-Works)
-- [Hardware Reference](Standard--Hardware-Reference)
-  - [Search](Standard--Hardware-Reference--Search)
-  - [Motors](Standard--Hardware-Reference--Motors)
-    - [Steps](Standard--Hardware-Reference--Motors--Steps)
-    - [Wiring](Standard--Hardware-Reference--Motors--Wiring)
-    - [Troubleshooting](Standard--Hardware-Reference--Motors--Troubleshooting)
+
 - IDU
   - [Hardware](Standard--IDU--Hardware)
+    - [Components](Standard--IDU--Hardware--Components)
   - [Software](Standard--IDU--Software)
   - [Known](Standard--IDU--Known)
 - ODU
   - [Hardware](Standard--ODU--Hardware)
+    - [Components](Standard--ODU--Hardware--Components)
+    - [Search](Standard--ODU--Hardware--Search)
+    - [Motors](Standard--ODU--Hardware--Motors)
+      - [Steps](Standard--ODU--Hardware--Motors--Steps)
+      - [Wiring](Standard--ODU--Hardware--Motors--Wiring)
+      - [Troubleshooting](Standard--ODU--Hardware--Motors--Troubleshooting)
   - [Software](Standard--ODU--Software)
     - [Console Commands: v1](Standard--ODU--Software--Console-Commands-v1)
     - [Console Commands: v3](Standard--ODU--Software--Console-Commands-v3)
