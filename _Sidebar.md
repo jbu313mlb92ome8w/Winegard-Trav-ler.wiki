@@ -3,7 +3,6 @@
 ### Standard Trav'ler
 - [How It Works](Standard--How-It-Works)
 - [General](Standard--General)
-
 - [IDU](Standard--IDU)
   - [Hardware](Standard--IDU--Hardware)
     - [Components](Standard--IDU--Hardware--Components)
