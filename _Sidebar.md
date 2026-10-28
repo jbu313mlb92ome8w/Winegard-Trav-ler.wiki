@@ -7,7 +7,7 @@
   - [IDU](IDU)
   - [ODU](ODU)
 
-### [Hardware](Hardware)
+### Hardware
 - [Standard](Standard)
   - [Chips](Standard_CHIPS)
   - [Motors](Motors)
