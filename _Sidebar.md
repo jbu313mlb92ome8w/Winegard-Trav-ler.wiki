@@ -12,7 +12,7 @@
 - [ODU](Standard--ODU)
   - [Hardware](Standard--ODU--Hardware)
     - [Components](Standard--ODU--Hardware--Components)
-    - [Search](Standard--ODU--Hardware--Search)
+    - [Auto Home and Search](Standard--ODU--Hardware--Auto-Home-and-Search)
     - [Motors](Standard--ODU--Hardware--Motors)
       - [Steps](Standard--ODU--Hardware--Motors--Steps)
       - [Wiring](Standard--ODU--Hardware--Motors--Wiring)
