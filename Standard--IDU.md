@@ -1,6 +1,6 @@
 See [IDU Codebase](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/tree/main/IDU) for the IDU `.bin`s and related files broke down per IDU.<br>
 
-IDU and ODU numbers do not correspond to each other unless there is a `@` with the numbers.<br>
+Known [IDU](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard--IDU--Known) and [ODU](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard--ODU--Known) numbers do not correspond to each other unless there is a `@` with the numbers.<br>
 
 ## Fun Facts:
 - The IDU can detect what ODU is connected on its own. However, to properly home the ODU the correct antenna needs selected in the User Menu > Installation (0000) > Select Antenna > LG Mount (2112) or SM Mount (0022). See [Hardware Versions](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard#hardware-versions) for more details.
