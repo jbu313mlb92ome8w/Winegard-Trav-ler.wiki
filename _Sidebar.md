@@ -1,9 +1,5 @@
 ### [Home](Home)
 
-### Hardware
-- [Standard](Standard)
-  - [Motors](Motors)
-
 ### Identification
 - [Which Unit Do I Have?](_identify)
 
