@@ -1,5 +1,5 @@
 ## Fun Facts
-- If you strip off all of the satellite hardware (reflector, LNB arm, skew mounting hardware) both the SM and LG have the same four hole motor plate pattern and use the same threads of bolts. Could be useful for making a universal antenna mount bracket.
+- If you strip off all of the satellite hardware (reflector, LNB arm, skew mounting hardware) both the SM and LG have the same four hole skew motor plate pattern and use the same threads of bolts. Could be useful for making a universal antenna mount bracket.
 
 ## Satellite Dish Packages:
 - SK-1000 (DN/BTV 1000)
