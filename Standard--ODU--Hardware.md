@@ -1,5 +1,6 @@
 ## Fun Facts
 - If you strip off all of the satellite hardware (reflector, LNB arm, skew mounting hardware) both the SM and LG have the same four hole skew motor plate pattern and use the same threads of bolts. Could be useful for making a universal antenna mount bracket.
+- There’s a debug port on the ODU board that can be directly plugged into and controlled without the need for the IDU. I actually don’t see any less information from connecting to the ODU directly than from using the IDU to ODU. I think it all gets passed through and the only thing the IDU does is give the user a UI to control basic options and sends them to the ODU. Caveat, the IDU does print out ODU connection errors if it cannot be connected to.
 
 ## Satellite Dish Packages:
 - SK-1000 (DN/BTV 1000)
