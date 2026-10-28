@@ -19,16 +19,14 @@
     - [Motors](Standard--ODU--Hardware--Motors)
       - [Steps](Standard--ODU--Hardware--Motors--Steps)
       - [Wiring](Standard--ODU--Hardware--Motors--Wiring)
-      - [Troubleshooting](Standard--ODU--Hardware--Motors--Troubleshooting)
   - [Software](Standard--ODU--Software)
     - [Console Commands: v1](Standard--ODU--Software--Console-Commands-v1)
     - [Console Commands: v3](Standard--ODU--Software--Console-Commands-v3)
   - [Known](Standard--ODU--Known)
+- Procedures
+  - [Firmware](Procedures--Firmware)
+  - [Motor Calibration](Procedures--Motor-Calibration)
 
 ### Pro Trav'ler
 - [How It Works](Pro--How-It-Works)
 - [Hardware Reference](Pro--Hardware-Reference)
-
-### Procedures
-- [Firmware Dumping](Procedures--Firmware-Dumping)
-- [Firmware Restoration](Procedures--Firmware-Restoration)
