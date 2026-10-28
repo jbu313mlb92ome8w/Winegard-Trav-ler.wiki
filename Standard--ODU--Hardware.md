@@ -1,6 +1,9 @@
 ## Fun Facts
 - If you strip off all of the satellite hardware (reflector, LNB arm, skew mounting hardware) both the SM and LG have the same four hole skew motor plate pattern and use the same threads of bolts. Could be useful for making a universal antenna mount bracket.
 - There’s a debug port on the ODU board that can be directly plugged into and controlled without the need for the IDU. I actually don’t see any less information from connecting to the ODU directly than from using the IDU to ODU. I think it all gets passed through and the only thing the IDU does is give the user a UI to control basic options and sends them to the ODU. Caveat, the IDU does print out ODU connection errors if it cannot be connected to.
+- The ODU can be removed from the turret and to tinker with it on the “bench”. Just need power and debug, no motors.
+- When plugging in a 48v into the ODU you get a "snap". That is a burst of current hitting the components, specifically charging the capacitors. That is not good for them. Not instantly breaking, but does cause them to wear quicker. An inrush current limiter (ICL) would  preferably be used to prevent the sudden surge. I am looking for a 48v compatible ICL, but have not found one yet. 
+  - To feed 48v power directly to the ODU I have made a pigtail using the “Micro-Fit 3.0mm Pitch” connection with a barrel plug for the power wires, green and yellow. In this configuration the data wires are not needed as the purpose is to use the debug port on the ODU. No two RS422 connections can be made at the same time and have them both work. Check your colors and the voltage on the ODU connector before making such a pigtail. That is why I am not listing the power specifics of my power wires.
 
 ## Satellite Dish Packages:
 - SK-1000 (DN/BTV 1000)
