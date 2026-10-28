@@ -8,7 +8,6 @@
 
 ### Hardware
 - [Standard](Standard)
-  - [Chips](Standard_CHIPS)
   - [Motors](Motors)
   - [How It Works](Standard_HIW)
 
