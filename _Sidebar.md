@@ -1,12 +1,12 @@
-### [Home](Home)
+# [Home](Home)
 
-### Standard Trav'ler
+## Standard Trav'ler
 - [How It Works](Standard--How-It-Works)
-- [Lessons Learned... the Hard Way](Standard--Lessons-Learned)
+- ##[Lessons Learned... the Hard Way](Standard--Lessons-Learned)
   - [Bootloader](Standard--Lessons-Learned--Bootloader)
   - [Velocity](Standard--Lessons-Learned--Velocity)
 - [General](Standard--General)
-- [IDU](Standard--IDU)
+- ##[IDU](Standard--IDU)
   - [Hardware](Standard--IDU--Hardware)
     - [Components](Standard--IDU--Hardware--Components)
     - [JTAG](Standard--IDU--Hardware--JTAG)
@@ -27,6 +27,6 @@
   - [ODU Firmware](Procedures--ODU-Firmware)
   - [Motor Calibration](Procedures--Motor-Calibration)
 
-### Pro Trav'ler
+## Pro Trav'ler
 - [How It Works](Pro--How-It-Works)
 - [Hardware Reference](Pro--Hardware-Reference)
