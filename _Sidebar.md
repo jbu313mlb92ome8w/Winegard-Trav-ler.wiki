@@ -2,9 +2,9 @@
 
 ### Standard Trav'ler
 - [How It Works](Standard--How-It-Works)
-- Lessons Learned... the Hard Way
-  - [Bootloader](Standard--Lessons_Learned-Bootloader)
-  - [Velocity](Standard--Lessons_Learned--Velocity)
+- Lessons Learned... the Hard Way](Standard--Lessons-Learned)
+  - [Bootloader](Standard--Lessons-Learned--Bootloader)
+  - [Velocity](Standard--Lessons-Learned--Velocity)
 - [General](Standard--General)
 - [IDU](Standard--IDU)
   - [Hardware](Standard--IDU--Hardware)
