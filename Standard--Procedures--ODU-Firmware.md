@@ -1,0 +1,1 @@
+This procedure, along with its scripts and known firmware, is maintained in the [ODU Codebase](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/tree/main/ODU).
