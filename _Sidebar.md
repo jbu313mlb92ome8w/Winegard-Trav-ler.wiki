@@ -4,7 +4,7 @@
 - [How It Works](Standard--How-It-Works)
 - [Lessons Learned... the Hard Way](Standard--Lessons-Learned)
   - [Bootloader](Standard--Lessons-Learned--Bootloader)
-  - [Velocity](Standard--Lessons-Learned--Velocity)
+  - [Velocity and Melting a MOSFET](Standard--Lessons-Learned--Velocity-and-Melting)
 - [General](Standard--General)
 - [IDU](Standard--IDU)
   - [Hardware](Standard--IDU--Hardware)
