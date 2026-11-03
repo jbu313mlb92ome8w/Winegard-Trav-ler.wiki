@@ -70,3 +70,4 @@ The IDU is not mandatory for ODU operation. The ODU will not auto Home or Search
     - Green Ground Continuity: .25Ω
     - Red Ground Continuity: 32Ω
     - Black Ground Continuity: 25.75Ω
+    - Does not include subtracting the resistance of the probes.
