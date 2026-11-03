@@ -25,7 +25,7 @@
   - [Known](Standard--ODU--Known)
 - Procedures
   - [ODU Firmware](Standard--Procedures--ODU-Firmware)
-  - [Motor Calibration](Procedures--Motor-Calibration)
+  - [Motor Calibration](Standard--Procedures--Motor-Calibration)
 
 ## Trav'ler Pro
 - [How It Works](Pro--How-It-Works)
