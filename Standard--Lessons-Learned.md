@@ -1,1 +1,1 @@
-Thing not to do with your Trav'ler... unless you want more work in your life.
+Things not to do with your Trav'ler... unless you want more work in your life.
