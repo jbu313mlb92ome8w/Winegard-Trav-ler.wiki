@@ -1,6 +1,6 @@
 # [Home](Home)
 
-## Standard Trav'ler
+## Trav'ler Standard
 - [How It Works](Standard--How-It-Works)
 - [Lessons Learned... the Hard Way](Standard--Lessons-Learned)
   - [Bootloader](Standard--Lessons-Learned--Bootloader)
@@ -27,6 +27,6 @@
   - [ODU Firmware](Procedures--ODU-Firmware)
   - [Motor Calibration](Procedures--Motor-Calibration)
 
-## Pro Trav'ler
+## Trav'ler Pro
 - [How It Works](Pro--How-It-Works)
 - [Hardware Reference](Pro--Hardware-Reference)
