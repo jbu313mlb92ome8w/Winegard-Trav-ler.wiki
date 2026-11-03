@@ -14,6 +14,11 @@ U25 = NXP MK64FN1M0VLQ12, Cortex-M4 at 120 MHz, 1 MB flash, 256 kB SRAM, USB, mu
 - TTL/UART(?): MOT
 - I2C: No label, between this chip and BCM
 
+U30 = Renesas ISL3171EIUZ, M8.118 Package
+- Debug transceiver chip
+- Source: https://www.alldatasheet.net/datasheet-pdf/view-marking/1054306/RENESAS/ISL3171EIUZ.html
+
+
 U32 = NXP LPC2103F, ARM7TDMI-S, only 32 kB flash
 - SPI: SPI0, a single pin
 
