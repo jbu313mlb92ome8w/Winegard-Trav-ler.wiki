@@ -1,5 +1,8 @@
 - All of the wire connectors (except the debug) are “Micro-Fit 3.0mm Pitch”.
 - All hardware is SAE, not metric.
-- The debug ports use RS422. I know testing has shown RS485 hardware chains work. The silkscreen on the back of the IDU and ODU have the pins labeled as RA, RB, TA, TB. When using a RS485 to USB adapter it would not work. Maybe the hardware chains using RS485 somehow gets the RS422 to work good enough. Using the RS485 chain could also be leading to missed/erroneous commands during operation.
-- The debug and six pin connector both use RS422. The only difference is the positive power. The debug +power wire is connected to the 5v rail. The six pin connector uses 48v.
+- The OEM power supply is a Mean Well part number GST120A48-P1M 48 volt 2.5 amp.
+- The debug ports use RS-422. I know testing has shown RS-485 hardware chains work. The silkscreen on the back of the IDU and ODU have the pins labeled as RA, RB, TA, TB. When using a RS485 to USB adapter it would not work. Maybe the hardware chains using RS-485 somehow gets the RS-422 to work good enough. Using the RS-485 chain could also be leading to missed/erroneous commands during operation.
+- The debug and six pin connector both use RS-422. The only difference is the positive power. The debug +power wire is connected to the 5v rail. The six pin connector uses 48v.
   - ODU "chips" can be manually powered by powering the 5v rail directly on the board. This is also the easiest way to provide 5v power to the board.
+- The baud rate to connect to the Debug and MOT ports is 57600.
+  - Example connection: `minicom -b 57600 -D /dev/ttyUSB0`
