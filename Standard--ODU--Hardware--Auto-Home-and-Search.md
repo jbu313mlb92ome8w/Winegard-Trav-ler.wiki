@@ -66,8 +66,9 @@ The IDU is not mandatory for ODU operation. The ODU will not auto Home or Search
 - 2014 ODUs are the only boards with a builtin replaceable fuse, be sure to have one in this setup. 
 - When plugging in a 48v into the ODU you get a "snap". That is a burst of current hitting the components, specifically charging the capacitors. That is not good for them. Not instantly breaking, but does cause them to wear quicker. An inrush current limiter (ICL) would  preferably be used to prevent the sudden surge. I am looking for a 48v compatible ICL, but have not found one yet. 
   - For a direct Debug port connection: To feed 48v power directly to the ODU I have made a pigtail using the “Micro-Fit 3.0mm Pitch” connection with a barrel plug for the power wires, green and yellow. In this configuration the data wires are not needed as the purpose is to use the debug port on the ODU. No two RS422 connections can be made at the same time and have them both work. Check your colors and the voltage on the ODU connector before making such a pigtail.
-  - > [!WARNING] NOTES FOR DEVELOPMENT. DO NOT USE.<br>
-    For a 6 pin connector only setup (to be able to use the 30' OEM cable): To feed 48v DC power directly to the ODU make a pigtail using the “Micro-Fit 3.0mm Pitch” connection with a barrel plug for the power wires, Yellow(+) and Green(-). An inrush current limiter is recommended for the 48v power input. Then connect the Orange(RA), Red(RB), Brown(TA), Black(TB) data cables and the Green(-) to a connector (likely a 6P6C).
+  - > [!WARNING]
+    > NOTES FOR DEVELOPMENT. DO NOT USE.
+  - For a 6 pin connector only setup (to be able to use the 30' OEM cable): To feed 48v DC power directly to the ODU make a pigtail using the “Micro-Fit 3.0mm Pitch” connection with a barrel plug for the power wires, Yellow(+) and Green(-). An inrush current limiter is recommended for the 48v power input. Then connect the Orange(RA), Red(RB), Brown(TA), Black(TB) data cables and the Green(-) to a connector (likely a 6P6C).
     - Green Ground Continuity: .25Ω
     - Red Ground Continuity: 32Ω
     - Black Ground Continuity: 25.75Ω
