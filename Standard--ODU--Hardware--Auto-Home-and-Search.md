@@ -68,7 +68,7 @@ The IDU is not mandatory for ODU operation. The ODU will not auto Home or Search
   - For a direct Debug port connection: To feed 48v power directly to the ODU I have made a pigtail using the “Micro-Fit 3.0mm Pitch” connection with a barrel plug for the power wires, green and yellow. In this configuration the data wires are not needed as the purpose is to use the debug port on the ODU. No two RS422 connections can be made at the same time and have them both work. Check your colors and the voltage on the ODU connector before making such a pigtail.
 > [!CAUTION]
 > The BELOW NOTES ARE FOR DEVELOPMENT. DO NOT USE.
->  - For a 6 pin connector only setup (to be able to use the 30' OEM cable): To feed 48v DC power directly to the ODU make a pigtail using the “Micro-Fit 3.0mm Pitch” connection with a barrel plug for the power wires, Yellow(+) and Green(-). An inrush current limiter is recommended for the 48v power input. Then connect the Orange(RA), Red(RB), Brown(TA), Black(TB) data cables and the Green(-) to a connector (likely a 6P6C).
+>  - For a 6 pin connector only setup (to be able to use the OEM 30' cable): To feed 48v DC power directly to the ODU make a pigtail using the “Micro-Fit 3.0mm Pitch” connection with a barrel plug for the power wires, Yellow(+) and Green(-). An inrush current limiter is recommended for the 48v power input. Then connect the Orange(RA), Red(RB), Brown(TA), Black(TB) data cables and the Green(-) to a connector (likely a 6P6C).
 >    - Green Ground Continuity: .25Ω
 >    - Red Ground Continuity: 32Ω
 >    - Black Ground Continuity: 25.75Ω
