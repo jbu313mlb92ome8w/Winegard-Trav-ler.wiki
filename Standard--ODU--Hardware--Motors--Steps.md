@@ -1,3 +1,10 @@
+#### Builtin Angle to Steps
+Just discovered this method to get step, would've save me a lot of time getting the below.
+
+ODU>`mot`<br>
+MOT>`atos motor angle`<br>
+ - Result: Steps = #
+
 #### LG Motors
 Used [ODU/2](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Standard--ODU--Known#odu-2) to gather values.
 
