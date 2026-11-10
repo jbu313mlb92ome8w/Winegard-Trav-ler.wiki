@@ -2,8 +2,9 @@ This is here because methods stopping Searching can affect the [Direct Motor Con
 
 ## Manual Homing
 Homing can be run at any time.<br>
-ODU>`home`
-HOME>`h`
+
+ODU>`home`<br>
+HOME>`h`<br>
 
 ## Disabling Auto Home and Search
 
