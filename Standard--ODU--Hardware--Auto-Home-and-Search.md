@@ -13,9 +13,7 @@ HOME>`h`
 
 #### Method 1 - IDU Every Boot
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu.
-
-Within approximately two seconds of the "POWER ON" message appearing, hold the "Enter" button on the IDU until "Enter User Menu?" prompt appears on the IDU display.<br>
-No further interaction needed.
+- Within approximately two seconds of the "POWER ON" message appearing, hold the "Enter" button on the IDU until "Enter User Menu?" prompt appears on the IDU display.<br>No further interaction needed.
 
 #### Method 2 - ODU/Serial Every IDU Boot #1 KISS
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu.
@@ -37,6 +35,7 @@ SearchNoGps>`s`
 #### Method 4 - NVS Modification Demo Mode #1
 - Will NOT generate random "??" and "SLK" serial output messages in dcmc > menu AFTER fake lock sequence is complete.
 - Will not Home or Search. Uses previous homing data to go to a safe location to simulate a satellite lock.
+  - SM and LG models both got to approximately AZ 406° EL 43° SK -30°
 - This is the method I am going to use/investigate for dcmc > menu development.
 - From boot, this setup takes around 60 seconds to complete.
 - If desired, Home can be run manually after fake lock.
