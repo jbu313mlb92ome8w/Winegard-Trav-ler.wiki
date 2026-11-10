@@ -2,7 +2,7 @@
 Just discovered this method to get step, would've save me a lot of time getting the below.
 
 ODU>`mot`<br>
-MOT>`atos motor angle`<br>
+MOT>`atos motor angle`
  - Result: Steps = #
 
 #### LG Motors
