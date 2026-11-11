@@ -6,6 +6,9 @@ Homing can be run at any time.
 ODU>`home`<br>
 HOME>`h`<br>
 
+## Powering Off
+If you use a custom antenna on or just don't want the Trav'ler to stow when powering off DO NOT use the Power button by itself. To power off without stowing press Power and Select together.
+
 ## Disabling Auto Home and Search
 
 #### Fun Facts
