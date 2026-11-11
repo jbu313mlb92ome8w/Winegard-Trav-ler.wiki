@@ -1,4 +1,4 @@
-This is here because methods stopping Searching can affect the [Direct Motor Control](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Motors#direct-motor-control) menu. Direct Motor Control is the most capable option for motor control.
+This is here because methods stopping Search can affect the [Direct Motor Control](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/wiki/Motors#direct-motor-control) menu. Direct Motor Control is the most capable option for motor control.
 
 ## Manual Homing
 Homing can be run at any time.
