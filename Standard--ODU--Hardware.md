@@ -23,7 +23,7 @@
 ## Hardware Versions:
 - LG-2112
   - Per a Windergard Installer, the LG has larger motors for the larger DirectTV and Shaw reflectors.
-  - Can be converted to the smaller Dish network satellite package.
+  - Can be converted to the smaller Dish Network satellite package.
 - SM-0022
   - Per a Windergard Installer, the SM has smaller motors for the smaller Dish Network reflector.
   - Can NOT be converted to the other satellite packages as the smaller EL motor can not support the extra weight.
