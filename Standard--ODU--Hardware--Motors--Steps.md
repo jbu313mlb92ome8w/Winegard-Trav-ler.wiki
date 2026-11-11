@@ -1,5 +1,5 @@
 #### Builtin Angle to Steps
-Just discovered this method to get step, would've save me a lot of time getting the below.
+Just discovered this method to get steps, would've saved me a lot of time getting the below.
 
 ODU>`mot`<br>
 MOT>`atos motor angle`
