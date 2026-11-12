@@ -1,5 +1,5 @@
 #### Builtin Angle to Steps
-Just discovered this method to get steps, would've saved me a lot of time getting the below. See [Angle to Step(atos) Table](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/tree/main/ODU/Helpers#angle-to-stepatos-table) for automatic script.
+Just discovered this method to get steps, would've saved me a lot of time getting the below. See [Angle to Step(atos) Table](https://github.com/jbu313mlb92ome8w/Winegard-Trav-ler/tree/main/ODU/Helpers#angle-to-stepatos-table) for automated script.
 
 ODU>`mot`<br>
 MOT>`atos motor angle`
